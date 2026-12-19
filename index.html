@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Venusology</title>
+<meta name="claude:search" content="A complete premium website for Venusology, a Singapore-based Chinese Metaphysics, BaZi and Feng Shui consultancy led by Venus Wang-Lysiak. Visitors read her story and press features, explore services and articles, and send a consultation enquiry. Oriental luxury look in white, deep red and gold with a wax-seal logo. A multi-page consultancy site with home, about, services, media, insights, contact and cafe pages.">
+<meta name="description" content="Venusology is a Singapore-based Chinese Metaphysics consultancy led by Venus Wang-Lysiak, offering BaZi, Feng Shui, personal and corporate consultations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--gold:#D4A72C;--gold-d:#9C7A1C;--red:#8B1E24;--red-d:#6E151B;--white:#fff;--champ:#E8D5A3;--ivory:#FAF8F2;--ink:#292929;--muted:#5d5752;--r:14px;
+--serif:"Playfair Display",Georgia,serif;--sans:Montserrat,system-ui,sans-serif;--han:"Noto Serif SC","Songti SC",serif;
+--lattice:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%23D4A72C' stroke-width='1.2'%3E%3Cpath d='M0 8h24v16H8v16h16v16H0M64 8H40v16h16v16H40v16h24M32 0v64'/%3E%3C/svg%3E")}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0 0 .5em;color:var(--red)}
+h1{font-size:clamp(38px,5.6vw,64px);line-height:1.05}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:clamp(21px,2vw,25px)}
+p{margin:0 0 1em}
+a{color:var(--red)}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+.kicker{font:italic 500 19px/1.3 var(--serif);color:var(--gold-d);margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:34px;height:1px;background:var(--gold)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:14px 28px;border-radius:999px;font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 8px 24px -10px rgba(156,122,28,.7)}
+.btn-gold:hover{background:#e2b73a}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:var(--red);color:var(--red);background:transparent}
+.btn-line:hover{background:var(--red);color:#fff}
+.btn-ghost{border-color:var(--champ);color:#fff;background:transparent}
+.btn-ghost:hover{background:#fff;color:var(--red)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ph-note{font-size:13px;color:var(--muted);font-style:italic}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--ivory);border:1px solid var(--champ);color:var(--gold-d)}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{border-color:var(--champ);box-shadow:0 6px 30px -20px rgba(41,41,41,.4)}
+.nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);min-height:80px;flex-wrap:wrap}
+.links{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:nowrap;white-space:nowrap}
+.links a{display:flex;align-items:center;min-height:44px;padding:0 clamp(7px,1vw,13px);font:600 12px/1 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);text-decoration:none;position:relative}
+.links a::after{content:"";position:absolute;left:clamp(7px,1vw,13px);right:clamp(7px,1vw,13px);bottom:8px;height:1.5px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.links a:hover::after,.links a[aria-current=page]::after{transform:scaleX(1)}
+.links a[aria-current=page]{color:var(--red)}
+.menu-btn{display:none}
+.nav>.btn-gold{flex:none;white-space:nowrap}
+@media(max-width:1180px){.logo small{display:none}}
+@media(max-width:940px){
+ .nav{min-height:0;padding-top:10px;gap:10px 16px}
+ .links{order:3;flex:1 0 100%;justify-content:space-between;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--champ);margin:0 calc(-1*clamp(18px,4vw,40px));padding:0 clamp(10px,3vw,32px)}
+ .links::-webkit-scrollbar{display:none}
+ .nav>.btn-gold{padding:12px 18px;min-height:44px}
+}
+@media(max-width:420px){.nav>.btn-gold{padding:10px 14px;font-size:11.5px}.logo b{font-size:21px}}
+
+/* views */
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.band{padding:clamp(64px,9vw,120px) 0}
+.ivory{background:var(--ivory)}
+.redband{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.redband::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.12;pointer-events:none}
+.redband h2,.redband h3{color:#fff}
+.redband .kicker{color:var(--champ)}
+.redband .lead{color:#f1dede}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* placeholder photo */
+.photo{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(160deg,#a22a31,var(--red) 45%,var(--red-d));display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.photo::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.14;z-index:-1}
+.photo .sil{position:absolute;inset:auto 0 0 0;height:88%;z-index:-1}
+.photo .lbl{margin:16px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);font-size:12.5px;font-weight:600;display:flex;gap:8px;align-items:center}
+.photo .lbl::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.photo .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;z-index:0}
+.frame .photo .lbl{position:absolute;top:0;left:0;z-index:1}
+.inset{position:absolute;right:-28px;bottom:-40px;width:46%;margin:0;background:#fff;padding:8px 8px 10px;border-radius:12px;box-shadow:0 24px 50px -20px rgba(41,41,41,.55);border:1px solid var(--champ);z-index:2}
+.inset img{width:100%;aspect-ratio:9/8;object-fit:cover;border-radius:8px}
+.inset figcaption{font-size:12.5px;font-weight:600;color:var(--red);padding:8px 4px 0}
+@media(max-width:820px){.inset{right:-12px;bottom:-30px;width:44%}}
+.photo.arch{border-radius:999px 999px var(--r) var(--r)}
+
+/* hero */
+.hero{position:relative;background:var(--white);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(calc(100vh - 76px),780px)}
+.hero-copy{padding:clamp(48px,7vw,96px) clamp(18px,4vw,40px) clamp(48px,7vw,96px) max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px));display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero-copy h1 span{display:block;font-style:italic;font-weight:500;color:var(--gold-d)}
+.hero-copy .lead{margin:6px 0 34px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-art{position:relative;background:var(--red);overflow:hidden;display:flex;align-items:center;justify-content:center;padding:56px 32px}
+.hero-art::before{content:"";position:absolute;inset:0;background:var(--lattice);background-size:80px;opacity:.13}
+.hero-art .han{position:absolute;font:600 clamp(260px,34vw,480px)/1 var(--han);color:var(--gold);opacity:.1;right:-4%;bottom:-8%;pointer-events:none}
+.ring{position:absolute;width:min(88%,560px);aspect-ratio:1;border:1px solid rgba(212,167,44,.55);border-radius:50%;animation:spin 120s linear infinite}
+.ring.r2{width:min(72%,460px);border-style:dashed;animation-direction:reverse;animation-duration:160s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-art .photo{width:min(78%,380px);aspect-ratio:3/4;border:2px solid var(--gold);box-shadow:0 0 0 10px rgba(212,167,44,.15),0 40px 80px -30px rgba(0,0,0,.6);background:linear-gradient(170deg,#f4ead2,var(--champ) 50%,#d9bf7f)}
+.hero-art .photo::before{opacity:.25;background-size:48px}
+.hero-badge{position:absolute;left:clamp(16px,4%,48px);bottom:clamp(24px,7%,60px);background:#fff;border-radius:var(--r);padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:250px;border-left:3px solid var(--gold)}
+.hero-badge b{display:block;font:600 18px/1.2 var(--serif);color:var(--red)}
+.hero-badge span{font-size:13px;color:var(--muted)}
+.hero-copy::after{content:"";position:absolute;right:0;top:12%;bottom:12%;width:1px;background:linear-gradient(transparent,var(--gold),transparent)}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr;min-height:0}.hero-art{min-height:520px;order:-1}.hero-copy::after{display:none}}
+
+/* facts strip */
+.facts{border-top:1px solid var(--champ);border-bottom:1px solid var(--champ);background:var(--ivory)}
+.facts ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.facts li{padding:26px 20px;text-align:center;border-left:1px solid var(--champ)}
+.facts li:first-child{border:0}
+.facts b{display:block;font:600 clamp(22px,2.4vw,30px)/1.1 var(--serif);color:var(--red)}
+.facts span{font-size:13.5px;color:var(--muted)}
+@media(max-width:760px){.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}.facts li:nth-child(3){border:0}.facts li:nth-child(n+3){border-top:1px solid var(--champ)}}
+
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,88px);align-items:center}
+.split .photo{aspect-ratio:4/5}
+.split.flip{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.frame{position:relative}
+.frame::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--gold);border-radius:var(--r);z-index:-1}
+@media(max-width:820px){.split,.split.flip{grid-template-columns:1fr}.frame{max-width:440px;margin-right:18px}}
+.sign{font:italic 500 22px/1.2 var(--serif);color:var(--gold-d);margin:18px 0 28px}
+
+/* service cards */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px}
+.head .lead{margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+@media(max-width:1060px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--champ);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(139,30,36,.45);border-color:var(--gold)}
+.card .art{aspect-ratio:4/3;background:var(--red);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .art::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.13}
+.card .art svg{width:46%;height:auto;position:relative;transition:transform .6s}
+.card:hover .art svg{transform:scale(1.07) rotate(-3deg)}
+.card .art .tag{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.9);font-size:11px}
+.card .body{padding:24px 22px 26px;display:flex;flex-direction:column;flex:1}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.card a.more{font:600 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--red);display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.card a.more::after{content:"→";color:var(--gold-d);transition:transform .3s}
+.card a.more:hover::after{transform:translateX(4px)}
+
+/* elements */
+.elements{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:48px;position:relative}
+.el{border:1px solid rgba(232,213,163,.45);border-radius:var(--r);padding:26px 14px 22px;text-align:center;background:rgba(0,0,0,.08);transition:background .3s,border-color .3s}
+.el:hover{background:rgba(212,167,44,.12);border-color:var(--gold)}
+.el i{display:block;font:600 46px/1 var(--han);font-style:normal;color:var(--gold);margin-bottom:12px}
+.el b{display:block;font:600 18px/1.2 var(--serif);color:#fff}
+.el span{font-size:13px;color:#ebd3d3}
+@media(max-width:760px){.elements{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:440px){.elements{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.phil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,72px);position:relative}
+.phil p{color:#f4e4e4}
+@media(max-width:820px){.phil{grid-template-columns:1fr}}
+blockquote.big{margin:0;font:italic 500 clamp(24px,2.6vw,32px)/1.35 var(--serif);color:#fff;border-left:2px solid var(--gold);padding-left:28px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border-radius:var(--r);padding:30px 26px;border:1px solid var(--champ);position:relative}
+.step::before{counter-increment:s;content:counter(s);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:var(--gold);font:600 20px/1 var(--serif);margin-bottom:18px;box-shadow:0 0 0 5px var(--ivory),0 0 0 6px var(--champ)}
+.step p{color:var(--muted);font-size:15px;margin:0}
+
+/* manila */
+.cities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:700px){.cities{grid-template-columns:1fr}}
+.city{border-radius:var(--r);padding:34px 30px;position:relative;overflow:hidden;border:1px solid var(--champ);background:#fff}
+.city.red{background:var(--red);border-color:var(--red);color:#fff}
+.city.red h3{color:#fff}.city.red p{color:#f1dede}
+.city .han{position:absolute;right:18px;top:10px;font:600 72px/1 var(--han);color:var(--gold);opacity:.25}
+.city dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:18px 0 0;font-size:14.5px}
+.city dt{font-weight:600}.city dd{margin:0}
+.city.red dt{color:var(--champ)}
+
+/* testimonials */
+.carousel{position:relative}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 10px}
+.track::-webkit-scrollbar{display:none}
+.quote{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:34px 30px 28px;position:relative;display:flex;flex-direction:column}
+@media(max-width:960px){.quote{flex-basis:calc((100% - 22px)/2)}}
+@media(max-width:620px){.quote{flex-basis:88%}}
+.quote::before{content:"\201C";font:700 82px/.6 var(--serif);color:var(--gold);display:block;height:40px}
+.quote p{font:italic 500 18px/1.55 var(--serif);color:var(--ink);flex:1}
+.quote .who{display:flex;align-items:center;gap:12px;font-size:14px;border-top:1px solid var(--ivory);padding-top:16px}
+.quote .av{width:42px;height:42px;border-radius:50%;background:var(--ivory);border:1px dashed var(--gold);flex:none}
+.quote .who b{display:block;color:var(--red)}
+.quote .who span{color:var(--muted);font-size:13px}
+.quote.ph{background:var(--ivory);border-style:dashed}
+.quote.ph p{color:var(--muted)}
+.cnav{display:flex;gap:10px;align-items:center}
+.cnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);font-size:18px;cursor:pointer;transition:.25s}
+.cnav button:hover{background:var(--red);color:#fff}
+
+/* cta */
+.cta{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.12}
+.cta .wrap{position:relative}
+.cta h2{color:#fff;max-width:18ch;margin:0 auto .4em}
+.cta p{color:#f1dede;max-width:54ch;margin:0 auto 34px}
+.cta .medal{width:170px;height:170px;margin:0 auto 26px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.logo img{width:54px;height:54px;flex:none;filter:drop-shadow(0 3px 6px rgba(139,30,36,.3))}
+.seal{position:absolute;width:clamp(96px,11vw,132px);right:clamp(16px,8%,90px);top:clamp(20px,8%,70px);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5));z-index:2}
+.logo small{text-transform:none}
+.cta .ctas{justify-content:center}
+
+/* page hero */
+.phero{background:var(--red);color:#fff;position:relative;overflow:hidden;padding:clamp(70px,9vw,120px) 0 clamp(60px,7vw,96px)}
+.phero::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.12}
+.phero .wrap{position:relative}
+.phero h1{color:#fff;max-width:18ch}
+.phero .lead{color:#f1dede}
+.phero .kicker{color:var(--champ)}
+.phero .han{position:absolute;right:4%;top:50%;transform:translateY(-50%);font:600 clamp(160px,22vw,300px)/1 var(--han);color:var(--gold);opacity:.14}
+.crumbs{font-size:13px;color:var(--champ);margin-bottom:22px}
+.crumbs a{color:var(--champ)}
+
+/* about timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:84px;top:8px;bottom:8px;width:1px;background:var(--champ)}
+.timeline li{display:grid;grid-template-columns:110px minmax(0,1fr);padding:0 0 34px;position:relative}
+.timeline li::after{content:"";position:absolute;left:78px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ivory)}
+.timeline b{font:600 20px/1.3 var(--serif);color:var(--red)}
+.timeline h4{font-size:20px;margin-bottom:6px}
+.timeline p{color:var(--muted);margin:0}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:820px){.values{grid-template-columns:1fr}}
+.value{padding:30px 26px;border-top:2px solid var(--gold);background:#fff;border-radius:0 0 var(--r) var(--r)}
+.value p{color:var(--muted);margin:0}
+
+/* services detail */
+.svc{padding:clamp(60px,8vw,110px) 0;border-bottom:1px solid var(--champ)}
+.svc:nth-of-type(even){background:var(--ivory)}
+.svc .art{aspect-ratio:5/4;border-radius:var(--r);background:var(--red);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.svc .art::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.13}
+.svc .art svg{width:42%;position:relative}
+.svc .art .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92)}
+.lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:26px 0 30px}
+@media(max-width:560px){.lists{grid-template-columns:1fr}}
+.lists h4{font:600 13px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gold-d);margin-bottom:12px}
+.lists ul{list-style:none;margin:0;padding:0}
+.lists li{padding:7px 0 7px 26px;position:relative;font-size:15px;border-bottom:1px solid rgba(232,213,163,.5)}
+.lists li::before{content:"";position:absolute;left:2px;top:15px;width:9px;height:9px;transform:rotate(45deg);border:1.5px solid var(--gold)}
+.subnav{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.subnav a{padding:10px 18px;border:1px solid rgba(232,213,163,.6);border-radius:999px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.subnav a:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+
+/* media */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.filters button{min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--champ);background:#fff;font:600 13px/1 var(--sans);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.mgrid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1000px}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:960px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mgrid,.mgrid.two{grid-template-columns:1fr}}
+.mcard{border-radius:var(--r);overflow:hidden;border:1px solid var(--champ);background:#fff;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .3s,box-shadow .3s}
+.mcard:hover{transform:translateY(-5px);box-shadow:0 26px 44px -28px rgba(139,30,36,.5)}
+.thumb{aspect-ratio:16/9;background:linear-gradient(150deg,var(--red),var(--red-d));position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.thumb::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.14}
+.thumb .play{width:64px;height:64px;border-radius:50%;background:var(--gold);display:grid;place-items:center;position:relative;box-shadow:0 0 0 8px rgba(212,167,44,.25);transition:transform .3s}
+.mcard:hover .play{transform:scale(1.1)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mcard:hover .thumb img{transform:scale(1.05)}
+.thumb.has-img::before{display:none}
+.thumb.has-img .play{opacity:.92}
+.thumb .play::after{content:"";border-left:18px solid var(--ink);border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.thumb .src{position:absolute;left:12px;top:12px;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--red)}
+.mcard .body{padding:20px 22px 24px}
+.mcard h3{font-size:19px;line-height:1.3}
+.mcard .go{font-size:13px;font-weight:600;color:var(--gold-d)}
+.mcard.ph .thumb{background:var(--ivory)}
+.mcard.ph .thumb::before{opacity:.35}
+.mcard.ph .thumb span{position:relative;font-size:13px;font-weight:600;color:var(--gold-d);border:1px dashed var(--gold);padding:8px 14px;border-radius:999px;background:#fff}
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.logos div{height:84px;border:1px dashed var(--gold);border-radius:var(--r);display:grid;place-items:center;font-size:12.5px;color:var(--muted);text-align:center;padding:8px;background:#fff}
+
+/* testimonials page */
+.tgrid{columns:3 300px;column-gap:22px}
+.tgrid .quote{break-inside:avoid;margin-bottom:22px;width:100%}
+.policy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:#fff;border:1px solid var(--champ);border-left:3px solid var(--gold);border-radius:var(--r);padding:26px 28px;margin-bottom:44px}
+.policy svg{width:40px}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,4vw,56px);align-items:start}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+form.enq{background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:clamp(24px,4vw,44px);box-shadow:0 30px 60px -40px rgba(139,30,36,.35)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.f{margin-bottom:18px}
+.f label{display:block;font-size:13.5px;font-weight:600;margin-bottom:7px}
+.f label em{font-style:normal;color:var(--muted);font-weight:500}
+.f input,.f select,.f textarea{width:100%;font:16px/1.4 var(--sans);color:var(--ink);padding:13px 15px;border:1px solid #d9cfb4;border-radius:10px;background:var(--ivory);min-height:50px;transition:border-color .25s,background .25s}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--gold);background:#fff;box-shadow:0 0 0 3px rgba(212,167,44,.25)}
+.f textarea{min-height:130px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:500;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #d9cfb4;border-radius:999px;cursor:pointer;min-height:44px;background:var(--ivory)}
+.chips input{width:auto;min-height:0;accent-color:var(--red)}
+.chips label:has(input:checked){background:var(--red);color:#fff;border-color:var(--red)}
+.ok{display:none;border-radius:var(--r);background:var(--ivory);border:1px solid var(--gold);padding:24px;margin-top:20px}
+.ok.show{display:block}
+.side{display:flex;flex-direction:column;gap:18px}
+.info{background:var(--red);color:#fff;border-radius:var(--r);padding:30px 28px;position:relative;overflow:hidden}
+.info::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.1}
+.info>*{position:relative}
+.info h3{color:#fff}
+.info dl{margin:0}
+.info dt{font-size:12.5px;font-weight:600;color:var(--champ);margin-top:16px}
+.info dd{margin:2px 0 0;font-size:15.5px}
+.info a{color:#fff}
+.mini{background:var(--ivory);border:1px solid var(--champ);border-radius:var(--r);padding:26px 26px}
+.mini ol{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+.mini li{margin-bottom:8px}
+.ph-field{background:rgba(255,255,255,.12);border:1px dashed var(--champ);border-radius:6px;padding:1px 8px;font-size:13.5px}
+.social{display:flex;gap:10px;margin-top:14px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);transition:.25s}
+.social a:hover{background:var(--gold);color:var(--ink)}
+.social svg{width:18px;height:18px}
+
+/* footer */
+footer{background:var(--ink);color:#cfc8bd;position:relative;font-size:14.5px}
+footer::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red))}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px;padding:72px 0 48px}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+footer .logo{color:#fff;margin:0 0 18px}
+footer .logo small{color:var(--gold)}
+footer h4{font:600 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:#cfc8bd;text-decoration:none}
+footer a:hover{color:var(--gold)}
+.fbot{border-top:1px solid #3d3d3d;padding:22px 0 28px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:13px;color:#a19a8f}
+.fbot nav{display:flex;gap:20px}
+
+
+/* header: menu | centred logo | contact */
+header{background:#fff;border-bottom:1px solid var(--champ);box-shadow:none;backdrop-filter:none}
+header.scrolled{box-shadow:0 8px 30px -22px rgba(41,41,41,.5)}
+header .nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:0;padding-top:10px;padding-bottom:10px;gap:12px;flex-wrap:nowrap}
+header .menu-btn{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;justify-self:start;width:52px;height:52px;border:0;background:none;border-radius:8px}
+header .menu-btn span,header .menu-btn span::before,header .menu-btn span::after{width:30px;height:3px;border-radius:2px;background:var(--red)}
+header .menu-btn span::before{top:-9px}header .menu-btn span::after{top:9px;width:22px}
+header .menu-btn:hover{background:var(--ivory)}
+.brand{display:flex;flex-direction:column;align-items:center;text-decoration:none;text-align:center;gap:4px}
+.brand img{width:64px;height:64px;filter:drop-shadow(0 4px 8px rgba(139,30,36,.25));transition:width .3s,height .3s}
+.brand b{font:500 19px/1 var(--sans);letter-spacing:.22em;color:var(--red)}
+.brand small{font:400 13px/1.2 var(--sans);letter-spacing:.08em;color:var(--red)}
+header.scrolled .brand img{width:46px;height:46px}
+.btn-outline{justify-self:end;border:2px solid var(--red);color:var(--red);background:#fff;border-radius:2px;text-transform:none;letter-spacing:.02em;font-size:15px;font-weight:500;padding:12px 30px}
+.btn-outline:hover{background:var(--red);color:#fff}
+@media(max-width:600px){.brand img{width:50px;height:50px}.brand b{font-size:15px;letter-spacing:.16em}.brand small{font-size:11px}.btn-outline{padding:10px 12px;font-size:13px}}
+@media(max-width:400px){.brand small{display:none}.btn-outline{padding:8px 10px;font-size:12px}}
+.scrim{position:fixed;inset:0;background:rgba(41,41,41,.45);opacity:0;visibility:hidden;transition:.3s;z-index:60}
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:var(--red);color:#fff;z-index:70;padding:28px 30px;display:flex;flex-direction:column;gap:18px;transform:translateX(-102%);transition:transform .4s cubic-bezier(.2,.8,.2,1);overflow-y:auto;border-right:3px solid var(--gold)}
+.drawer::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.08;pointer-events:none}
+.drawer>*{position:relative}
+body.menu-open .drawer{transform:none}
+body.menu-open .scrim{opacity:1;visibility:visible}
+.drawer .close{align-self:flex-end;width:44px;height:44px;border:1px solid var(--champ);border-radius:50%;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.drawer .dlogo{width:90px;height:90px;align-self:center;filter:drop-shadow(0 6px 12px rgba(0,0,0,.4))}
+.drawer .links{flex-direction:column;gap:0;position:static;opacity:1;visibility:visible;transform:none;background:none;padding:0;border:0;margin:0;white-space:normal;overflow:visible}
+.drawer .links li{border-bottom:1px solid rgba(232,213,163,.25)}
+.drawer .links a{color:#fff;font:500 24px/1 var(--serif);text-transform:none;letter-spacing:0;padding:16px 0;min-height:56px}
+.drawer .links a::after{display:none}
+.drawer .links a:hover,.drawer .links a[aria-current=page]{color:var(--gold)}
+.drawer .btn{margin-top:8px}
+.dtag{font:italic 500 16px/1.3 var(--serif);color:var(--champ);text-align:center;margin:auto 0 0}
+html{scroll-padding-top:130px}
+
+/* centred hero */
+.hero-grid{grid-template-columns:1fr;min-height:0}
+.hero-art{order:-1;min-height:clamp(480px,70vh,660px);padding:48px 20px}
+.hero-art .photo{width:min(64vw,360px)}
+.hero-art .han{right:auto;left:50%;transform:translateX(-50%);bottom:-12%}
+.hero-art .seal{right:auto;left:calc(50% + min(28vw,150px));top:clamp(30px,10%,80px)}
+.hero-badge{left:auto;right:calc(50% + min(26vw,150px));bottom:clamp(30px,10%,70px)}
+.hero-copy{padding:clamp(40px,6vw,72px) clamp(18px,4vw,40px);align-items:center;text-align:center;max-width:900px;margin:0 auto}
+.hero-copy::after{display:none}
+.hero-copy .kicker{justify-content:center}
+.hero-copy .kicker::after{content:"";width:34px;height:1px;background:var(--gold)}
+.hero-copy .lead{margin-left:auto;margin-right:auto}
+.hero-copy .ctas{justify-content:center}
+@media(max-width:640px){.hero-badge{display:none}.hero-art .seal{left:auto;right:12px;width:84px}}
+
+.connect{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,64px);align-items:center}
+@media(max-width:900px){.connect{grid-template-columns:1fr}}
+.cimg{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px rgba(139,30,36,.5);border:1px solid var(--champ)}
+.cimg img{width:100%;height:auto}
+.topics{font-size:13px;font-weight:600;letter-spacing:.12em;color:var(--gold-d);text-transform:uppercase}
+.clist{display:grid;gap:12px;margin-top:20px}
+.crow{display:flex;align-items:center;gap:16px;padding:14px 18px;background:#fff;border:1px solid var(--champ);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .25s,transform .25s}
+.crow:hover{border-color:var(--gold);transform:translateX(4px)}
+.ci{width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.ci svg{width:22px;height:22px}
+.crow small{display:block;font-size:12.5px;color:var(--muted)}
+.crow b{font:600 21px/1.2 var(--serif);color:var(--red)}
+
+.rsgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:980px){.rsgrid{grid-template-columns:1fr}}
+.rs{display:grid;grid-template-columns:200px minmax(0,1fr);background:#fff;border:1px solid var(--champ);border-radius:var(--r);overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.rs:hover{border-color:var(--gold);box-shadow:0 26px 44px -30px rgba(139,30,36,.45)}
+.rsimg img{width:100%;height:100%;object-fit:cover;min-height:200px}
+.rsbody{padding:22px 22px 18px}
+.rshead{display:flex;gap:14px;align-items:flex-start;margin-bottom:10px}
+.rsn{font:500 40px/1 var(--serif);color:var(--gold-d)}
+.rshead h3{font-size:20px;margin:2px 0 4px;text-transform:uppercase;letter-spacing:.03em}
+.rshead small{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.rs ul{list-style:none;margin:0 0 6px;padding:0}
+.rs li{font-size:14.5px;padding:4px 0 4px 18px;position:relative}
+.rs li::before{content:"";position:absolute;left:0;top:12px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.rs a.more{font:600 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--red);display:inline-flex;min-height:44px;align-items:center;gap:8px}
+.rs a.more::after{content:"→";color:var(--gold-d)}
+@media(max-width:560px){.rs{grid-template-columns:1fr}.rsimg img{aspect-ratio:16/9;min-height:0}}
+.values4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px;border-top:1px solid var(--champ);padding-top:26px}
+@media(max-width:820px){.values4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.values4 b{display:block;font:600 16px/1.3 var(--serif);color:var(--red);text-transform:uppercase;letter-spacing:.03em}
+.values4 span{font-size:14px;color:var(--muted)}
+
+.pfeature{border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 40px 80px -40px rgba(139,30,36,.6);border:1px solid var(--gold);aspect-ratio:832/464;max-width:1100px;margin:0 auto}
+.pfeature video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.pgrid:empty{display:none}
+
+/* v3: blush, champagne, marble */
+:root{--blush:#F6E7E4;--pearl:#FDFBF8;--marble:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .02' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .91 0 0 0 0 .84 0 0 0 0 .70 0 0 0 -1.6 1.15'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E")}
+.ivory{background:var(--marble) center/cover,linear-gradient(160deg,var(--pearl),var(--blush))}
+.hero{background:linear-gradient(180deg,#fff,var(--pearl))}
+.tagline2{font:italic 500 clamp(20px,2vw,26px)/1.3 var(--serif);color:var(--gold-d);margin:-6px 0 12px}
+.center{text-align:center}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:860px){.pillars{grid-template-columns:1fr}}
+.pillar{background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:34px 28px 26px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.pillar:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 30px 50px -30px rgba(139,30,36,.45)}
+.pillar::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--blush),var(--gold),var(--blush))}
+.pillar i{position:absolute;right:16px;top:6px;font:600 84px/1 var(--han);font-style:normal;color:var(--gold);opacity:.18}
+.pillar small{display:block;font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.pillar h3{font-size:34px;margin:10px 0 8px}
+.pillar p{color:var(--muted)}
+.pillar ul{list-style:none;margin:0 0 10px;padding:0}
+.pillar li{padding:7px 0 7px 22px;position:relative;font-size:15px;border-bottom:1px solid var(--blush)}
+.pillar li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;transform:rotate(45deg);border:1.5px solid var(--gold)}
+.pillar a.more,.hubcard em{font:600 12.5px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--red);display:inline-flex;min-height:44px;align-items:center}
+.hub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.hub{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.hub{grid-template-columns:1fr}}
+.hubcard{display:flex;flex-direction:column;gap:6px;padding:26px 24px 16px;background:#fff;border:1px solid var(--champ);border-radius:var(--r);text-decoration:none;color:var(--ink);transition:transform .3s,box-shadow .3s,border-color .3s}
+.hubcard:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 26px 44px -30px rgba(139,30,36,.45)}
+.hubcard .hi{width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin-bottom:8px;box-shadow:0 0 0 5px var(--blush)}
+.hubcard .hi svg{width:34px;height:34px}
+.hubcard b{font:600 21px/1.25 var(--serif);color:var(--red)}
+.hubcard>span:not(.hi){font-size:14.5px;color:var(--muted);flex:1}
+.solutions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+@media(max-width:760px){.solutions{grid-template-columns:1fr}}
+.sol{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding:32px 30px;border-radius:var(--r);text-decoration:none;color:var(--ink);background:var(--marble) center/cover,linear-gradient(160deg,var(--pearl),var(--blush));border:1px solid var(--champ);transition:transform .3s}
+.sol:hover{transform:translateY(-4px)}
+.sol.red{background:var(--red);color:#fff;border-color:var(--red)}
+.sol .han{position:absolute;right:18px;top:8px;font:600 80px/1 var(--han);color:var(--gold);opacity:.22}
+.sol small{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.sol.red small{color:var(--champ)}
+.sol b{font:600 26px/1.2 var(--serif);color:var(--red)}
+.sol.red b{color:#fff}
+.sol>span:not(.han){font-size:15px;opacity:.85;max-width:44ch}
+.sol em{font:600 12.5px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d);margin-top:8px}
+.sol.red em{color:var(--gold)}
+.mission{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.mission{grid-template-columns:1fr}}
+.mission>div{text-align:center;padding:30px 22px;border:1px solid var(--champ);border-radius:var(--r);background:#fff}
+.mission i{display:block;font:600 44px/1 var(--han);font-style:normal;color:var(--gold);margin-bottom:12px}
+.mission b{display:block;font:600 22px/1.2 var(--serif);color:var(--red);margin-bottom:6px}
+.mission span{color:var(--muted);font-size:15px}
+.creds{list-style:none;margin:16px 0 0;padding:0}
+.creds li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--champ);font-size:16px}
+.creds li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:12px;transform:rotate(45deg);background:var(--gold)}
+.svcart{aspect-ratio:5/4;border-radius:var(--r);background:var(--red);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.svcart::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.13}
+.svcart svg{width:42%;position:relative}
+.svcart .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92)}
+.venn{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.venn span{position:absolute;width:58%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:600 22px/1 var(--serif);color:var(--red);border:1.5px solid var(--gold);background:rgba(246,231,228,.55)}
+.venn .c1{left:0;top:4%;place-items:center start;padding-left:14%}
+.venn .c2{right:0;top:4%;place-items:center end;padding-right:14%}
+.venn .c3{left:21%;bottom:0;place-items:end center;padding-bottom:16%}
+.venn b{position:absolute;left:50%;top:50%;transform:translate(-50%,-30%);font:600 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--red);padding:10px 14px;border-radius:999px;box-shadow:0 0 0 4px var(--gold)}
+.topicsgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.topicsgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.topicsgrid div{background:#fff;border:1px solid var(--champ);border-top:3px solid var(--gold);border-radius:var(--r);padding:22px 18px}
+.topicsgrid b{font:600 18px/1.3 var(--serif);color:var(--red)}
+.drawer .links li.sub a{font-size:18px;padding-left:18px;min-height:44px;color:var(--champ)}
+.toplinks a{padding:0 12px;font-size:11.5px}
+
+.drawer .links .grow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.drawer .links .grow a{flex:1}
+.drawer .tog{width:44px;height:44px;border-radius:50%;border:1px solid rgba(232,213,163,.45);background:none;color:var(--gold);font:400 24px/1 var(--sans);cursor:pointer;flex:none;transition:transform .3s,background .3s}
+.drawer .tog[aria-expanded=true]{transform:rotate(45deg);background:rgba(212,167,44,.15)}
+.drawer .subm{list-style:none;margin:0 0 10px;padding:0 0 0 16px;border-left:1px solid rgba(232,213,163,.35)}
+.drawer .subm li{border:0}
+.drawer .subm a{font:500 17px/1.2 var(--sans)!important;color:var(--champ)!important;min-height:44px!important;padding:12px 0!important}
+.drawer .subm a:hover,.drawer .subm a[aria-current=page]{color:var(--gold)!important}
+
+.hero-art::before{display:none}
+.hero-art{background:var(--red)}
+.hero-art .photo::before{display:none}
+.hero-art .photo{width:min(90%,480px)}
+@media(max-width:880px){.hero-art .photo{width:min(84vw,440px)}}
+.brand span{display:flex;flex-direction:column;align-items:center;gap:6px}.site-head .brand b,header .brand b{font-size:clamp(18px,2.2vw,26px);letter-spacing:.28em}header .brand small{display:block;font-size:clamp(9px,1vw,12px);letter-spacing:.2em;text-transform:uppercase}
+.evgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.evslot{border:1.5px dashed var(--champ);border-radius:var(--r);min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:24px;background:rgba(255,255,255,.6)}.evslot span{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}.evslot small{color:var(--muted);font-size:14px}.evc{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px}.evc li{display:flex;gap:12px;align-items:baseline}.evc span{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d);min-width:90px}.evc a{color:var(--red);font-weight:600}
+@media(max-width:880px){.evgrid{grid-template-columns:1fr}.evslot{min-height:120px}}
+.crow b,footer li a,.info dd a{overflow-wrap:anywhere}
+.mcta{display:none}
+@media(max-width:820px){header .btn-book{display:none}header .nav{grid-template-columns:52px 1fr 52px}.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;align-items:center;justify-content:center;min-height:50px;border-radius:999px;background:var(--gold);color:var(--ink);font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}.mcta.off{display:none}body{padding-bottom:80px}}
+.hero-art{flex-direction:column;gap:22px}
+.hero-art .hero-badge{display:block;position:relative;left:auto;right:auto;bottom:auto;z-index:3;max-width:min(92%,440px);text-align:center;border-left:0;border-top:3px solid var(--gold);white-space:normal}
+.hero-badge b,.hero-badge span{display:block}
+.pcard.feature .pimgw{min-height:460px}.pcard.feature .pimgw img{object-position:center 12%}
+@media(max-width:880px){.pcard.feature{grid-template-columns:1fr}.pcard.feature .pimgw{min-height:0;aspect-ratio:4/5}}
+.hero-duo{position:relative;z-index:1;width:min(74%,460px)}
+.hero-duo .photo{width:100%}
+.hero-logo{position:absolute;top:-2%;right:calc(-1*clamp(75px,8.5vw,125px));width:clamp(132px,15vw,205px);height:auto;z-index:2}
+@media(max-width:880px){.hero-duo{width:min(76vw,420px)}.hero-logo{width:clamp(97px,29vw,170px);right:-13vw;top:-5%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+/* ===== v2 multi-page ===== */
+main>section[data-view]{display:none}
+main>section[data-view].on{display:block;animation:fade .5s ease}
+header .nav{grid-template-columns:1fr auto 1fr}
+.btn-book{justify-self:end;padding:12px 22px;min-height:46px}
+.toplinks{border-top:1px solid var(--champ);background:#fff}
+.toplinks ul{display:flex;justify-content:center;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.toplinks a{display:flex;align-items:center;min-height:46px;padding:0 16px;font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none;position:relative}
+.toplinks a::after{content:"";position:absolute;left:16px;right:16px;bottom:10px;height:1.5px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.toplinks a:hover::after,.toplinks a[aria-current=page]::after{transform:scaleX(1)}
+.toplinks a[aria-current=page]{color:var(--red)}
+@media(max-width:900px){.toplinks{display:none}}
+@media(max-width:600px){.btn-book{padding:10px 12px;font-size:11px;letter-spacing:.04em}}
+html{scroll-padding-top:110px}
+
+.perspectives{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+@media(max-width:820px){.perspectives{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.perspectives{grid-template-columns:1fr}}
+.persp{background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:24px 22px;display:flex;gap:16px;align-items:flex-start}
+.persp i{font:600 30px/1 var(--han);font-style:normal;color:var(--gold-d);flex:none;width:44px;height:44px;border-radius:50%;background:var(--ivory);border:1px solid var(--champ);display:grid;place-items:center;font-size:20px}
+.persp b{display:block;font:600 18px/1.25 var(--serif);color:var(--red);margin-bottom:4px}
+.persp span{font-size:14.5px;color:var(--muted)}
+
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.cards.three{grid-template-columns:1fr}}
+
+.press{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.press{grid-template-columns:1fr}}
+.pcard{background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:28px 28px 26px;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 26px 44px -30px rgba(139,30,36,.5);border-color:var(--gold)}
+.pub{font:700 22px/1 var(--serif);color:var(--ink);letter-spacing:.02em;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.pub em{font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d);border:1px solid var(--champ);border-radius:999px;padding:5px 10px}
+.pcard h3{font-size:22px;line-height:1.25}
+.pcard p{color:var(--muted);font-size:15px;flex:1}
+.pcard .meta{font-size:13px;color:var(--muted);margin-bottom:14px}
+.pcard a.more,.acard a.more{font:600 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--red);display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.pcard a.more::after,.acard a.more::after{content:"→";color:var(--gold-d)}
+.pcard.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;padding:0;overflow:hidden}
+.pcard.feature .pimgw{min-height:320px;position:relative}
+.pcard.feature .pimgw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pcard.feature .ptext{padding:34px 34px 30px 0;display:flex;flex-direction:column}
+@media(max-width:760px){.pcard.feature{grid-template-columns:1fr}.pcard.feature .ptext{padding:0 24px 24px}}
+
+.cafe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:820px){.cafe{grid-template-columns:1fr}}
+.cafe-img{border-radius:var(--r);overflow:hidden;position:relative;box-shadow:0 30px 60px -30px rgba(41,41,41,.5)}
+.cafe-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.cafe-sep{font-size:12.5px;color:var(--muted);border-top:1px solid var(--champ);padding-top:12px;margin-top:6px}
+.beliefs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+
+.hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:820px){.hs{grid-template-columns:1fr}}
+.h3card{background:#fff;border:1px solid var(--champ);border-radius:var(--r);padding:36px 28px 30px;text-align:center;position:relative;overflow:hidden}
+.h3card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--champ),var(--gold),var(--champ))}
+.h3card .big{font:600 64px/1 var(--serif);color:var(--gold);display:block}
+.h3card small{display:block;font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin:12px 0 14px}
+.h3card h3{font-size:26px}
+.h3card p{color:var(--muted);margin:0}
+
+.disclaimer{background:var(--ivory);border:1px solid var(--champ);border-left:3px solid var(--gold);border-radius:var(--r);padding:20px 24px;font-size:14.5px;color:var(--muted)}
+.howto{counter-reset:h;list-style:none;margin:0;padding:0}
+.howto li{counter-increment:h;position:relative;padding:4px 0 10px 38px;font-size:15px}
+.howto li::before{content:counter(h);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--red);color:var(--gold);font:600 13px/26px var(--sans);text-align:center}
+.lists.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.lists.three{grid-template-columns:1fr}}
+
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:620px){.vgrid{grid-template-columns:1fr}}
+
+.agrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:960px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.agrid{grid-template-columns:1fr}}
+.acard{background:#fff;border:1px solid var(--champ);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.acard:hover{transform:translateY(-4px);box-shadow:0 26px 44px -30px rgba(139,30,36,.5)}
+.acover{aspect-ratio:16/9;background:var(--red);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.acover::before{content:"";position:absolute;inset:0;background:var(--lattice);opacity:.13}
+.acover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.acover svg{width:34%;position:relative}
+.acard .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.acard h3{font-size:21px;line-height:1.3}
+.acard p{color:var(--muted);font-size:15px;flex:1}
+.ameta{font-size:13px;color:var(--muted);margin-bottom:10px}
+.article{max-width:760px;margin:0 auto}
+.article .acover{border-radius:var(--r);margin-bottom:30px;aspect-ratio:2/1}
+.article h2{font-size:clamp(24px,2.6vw,30px);margin-top:1.4em}
+.article p,.article li{font-size:17px;line-height:1.75}
+.article .note{font-size:14px;color:var(--muted);font-style:italic;border-top:1px solid var(--champ);padding-top:14px;margin-top:30px}
+.byline{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#f1dede;margin-top:10px}
+
+.legal{max-width:760px}
+.legal h2{font-size:28px;margin-top:1.2em}
+.legal p{color:var(--muted)}
+.f .opts{display:flex;flex-wrap:wrap;gap:8px}
+.timeline::before{left:124px}
+.timeline li{grid-template-columns:150px minmax(0,1fr)}
+.timeline li::after{left:118px;box-shadow:0 0 0 5px var(--ivory)}
+.timeline b{font-size:16px;line-height:1.3;padding-right:36px}
+@media(max-width:560px){.timeline::before{left:6px}.timeline li{grid-template-columns:1fr;padding-left:30px}.timeline li::after{left:0}}
+.svc .art img{z-index:0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22.5" fill="#8B1E24"/><circle cx="24" cy="24" r="19" fill="none" stroke="#D4A72C" stroke-width="1"/><path d="M24 9l3.2 10.4L38 24l-10.8 4.6L24 39l-3.2-10.4L10 24l10.8-4.6z" fill="#D4A72C"/><circle cx="24" cy="24" r="3.2" fill="#8B1E24"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 120 120" fill="none" stroke="#D4A72C" stroke-width="2"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="44" stroke-dasharray="3 5"/><circle cx="60" cy="60" r="30"/><path d="M60 4v112M4 60h112M20 20l80 80M100 20l-80 80" stroke-width="1" opacity=".5"/><path d="M60 34l7 26-7 26-7-26z" fill="#D4A72C"/><circle cx="60" cy="60" r="5" fill="#8B1E24"/></symbol>
+  <symbol id="i-pillars" viewBox="0 0 120 120" fill="none" stroke="#D4A72C" stroke-width="2"><path d="M8 18h104M8 102h104"/><rect x="14" y="26" width="18" height="68" rx="3"/><rect x="40" y="26" width="18" height="68" rx="3"/><rect x="66" y="26" width="18" height="68" rx="3"/><rect x="92" y="26" width="18" height="68" rx="3"/><path d="M14 60h18M40 60h18M66 60h18M92 60h18"/><circle cx="23" cy="43" r="4" fill="#D4A72C"/><circle cx="49" cy="77" r="4" fill="#D4A72C"/><circle cx="75" cy="43" r="4" fill="#D4A72C"/><circle cx="101" cy="77" r="4" fill="#D4A72C"/></symbol>
+  <symbol id="i-lotus" viewBox="0 0 120 120" fill="none" stroke="#D4A72C" stroke-width="2"><path d="M60 22c14 16 14 44 0 62-14-18-14-46 0-62z"/><path d="M60 84C46 70 30 62 14 62c4 18 24 26 46 22zM60 84c14-14 30-22 46-22-4 18-24 26-46 22z"/><path d="M60 84c-10-16-26-30-40-34 0 16 16 30 40 34zM60 84c10-16 26-30 40-34 0 16-16 30-40 34z" opacity=".55"/><path d="M20 98h80" /><circle cx="60" cy="12" r="3" fill="#D4A72C"/></symbol>
+  <symbol id="i-tower" viewBox="0 0 120 120" fill="none" stroke="#D4A72C" stroke-width="2"><path d="M10 108h100"/><rect x="22" y="44" width="28" height="64"/><rect x="58" y="16" width="40" height="92"/><path d="M58 16l20-10 20 10"/><path d="M66 30h8M82 30h8M66 46h8M82 46h8M66 62h8M82 62h8M66 78h8M82 78h8M30 58h12M30 74h12M30 90h12" stroke-width="3"/><circle cx="36" cy="30" r="8"/><path d="M36 22v-6M36 38v6M28 30h-6M44 30h6" stroke-width="1.4"/></symbol>
+  <symbol id="sil" viewBox="0 0 300 380" preserveAspectRatio="xMidYMax meet"><ellipse cx="150" cy="128" rx="58" ry="70" fill="currentColor"/><path d="M92 120c-6-70 120-84 118 4 8 30 10 70 22 96-30-12-38-34-40-52-4 30-90 32-96 0-6 20-12 40-34 50 18-30 22-60 30-98z" fill="currentColor"/><path d="M20 380c6-90 60-150 130-150s124 60 130 150z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<a href="#home" class="tag" style="position:absolute;left:-999px">Skip to content</a>
+
+<header id="top">
+ <div class="wrap nav">
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true"><rect y="1" width="32" height="3" rx="1.5" fill="#8B1E24"/><rect y="10.5" width="32" height="3" rx="1.5" fill="#8B1E24"/><rect y="20" width="22" height="3" rx="1.5" fill="#8B1E24"/></svg></button>
+  <a class="brand" href="#home" aria-label="Venusology home"><span><b>VENUSOLOGY</b><small>Aligning Wealth &amp; Strategy</small></span></a>
+  <a class="btn btn-gold btn-book" href="#contact">Book a consultation</a>
+ </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Main menu">
+ <button class="close" id="closeBtn" aria-label="Close menu">×</button>
+ <img src="logo.webp" alt="" width="90" height="90" class="dlogo">
+ <ul class="links" id="links"><li><a href="#home">Home</a></li><li class="grp"><div class="grow"><a href="#about">About</a><button type="button" class="tog" aria-expanded="false" aria-controls="sub-about" aria-label="Show About pages"><span aria-hidden="true">+</span></button></div><ul class="subm" id="sub-about" hidden><li><a href="#approach">Our Approach</a></li></ul></li><li class="grp"><div class="grow"><a href="#services">Services</a><button type="button" class="tog" aria-expanded="false" aria-controls="sub-services" aria-label="Show Services pages"><span aria-hidden="true">+</span></button></div><ul class="subm" id="sub-services" hidden><li><a href="#corporate-feng-shui">Corporate Feng Shui</a></li><li><a href="#residential-feng-shui">Residential Feng Shui</a></li><li><a href="#bazi-analysis">BaZi Destiny Analysis</a></li><li><a href="#yearly-forecast">Yearly Forecast</a></li><li><a href="#education">Education &amp; Training</a></li></ul></li><li><a href="#readings">Reading Sessions</a></li><li class="grp"><div class="grow"><a href="#events">Events</a><button type="button" class="tog" aria-expanded="false" aria-controls="sub-events" aria-label="Show Events pages"><span aria-hidden="true">+</span></button></div><ul class="subm" id="sub-events" hidden><li><a href="#corporate-events">Corporate Events</a></li><li><a href="#lifestyle-events">Lifestyle Events</a></li><li><a href="#cafe">Venusology Cafe</a></li></ul></li><li class="grp"><div class="grow"><a href="#media">Media</a><button type="button" class="tog" aria-expanded="false" aria-controls="sub-media" aria-label="Show Media pages"><span aria-hidden="true">+</span></button></div><ul class="subm" id="sub-media" hidden><li><a href="#insights">Insights</a></li></ul></li><li><a href="#contact">Contact</a></li></ul>
+ <a class="btn btn-gold" href="#contact">Book a consultation</a>
+ <p class="dtag">Create the Future You Desire</p>
+</nav>
+
+<main id="main">
+
+<!-- ========== HOME ========== -->
+<section data-view="home" data-title="Venusology | Aligning Wealth & Strategy · Corporate Feng Shui & BaZi, Singapore" data-desc="Venusology is a Singapore-based Chinese Metaphysics consultancy led by Venus Wang-Lysiak, offering BaZi, Feng Shui, personal and corporate consultations.">
+ <div class="hero">
+  <div class="hero-grid">
+   <div class="hero-copy">
+    <div class="kicker">Venusology</div>
+    <h1>Aligning Wealth <span>&amp; Strategy</span></h1>
+    <p class="tagline2">Create the Future You Desire.</p>
+    <p class="lead">Where Space, People and Timing Align to Shape Your Future.</p>
+    <div class="ctas">
+     <a class="btn btn-line" href="#approach">Discover our approach</a>
+     <a class="btn btn-gold" href="#contact">Book a consultation</a>
+    </div>
+   </div>
+   <div class="hero-art">
+    <div class="hero-duo"><div class="photo arch"><img class="pimg" src="hero-main.webp" fetchpriority="high" decoding="async" alt="Venus Wang-Lysiak in a dragon qipao" style="object-position:center top"></div><img class="hero-logo" src="hero-seal.webp" alt="Venusology seal"></div>
+    <div class="hero-badge"><b>Venus Wang</b><span>Founder of Venusology · Corporate Feng Shui &amp; BaZi</span></div>
+   </div>
+  </div>
+ </div>
+
+
+ <div class="band" id="portfolio">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Portfolio</div><h2>Venus in action</h2></div><p class="lead" style="max-width:46ch">Talks, events and moments from Venus's work with audiences and clients.</p></div>
+   <div class="pfeature reveal">
+    <video controls playsinline preload="none" poster="portfolio/video1-poster.webp" aria-label="Event highlights with Venus Wang-Lysiak"><source src="portfolio/video1.mp4" type="video/mp4"></video>
+   </div>
+   <div class="pgrid" id="pgrid"></div>
+  </div>
+ </div>
+ <div class="facts"><div class="wrap"><ul>
+  <li><b>20+ years</b><span>Property, Feng Shui &amp; metaphysics</span></li>
+  <li><b>Top Rookie at 21</b><span>Institute of Estate Agents</span></li>
+  <li><b>Since 2006</b><span>Seminars and talks</span></li>
+  <li><b>Singapore · Manila · Cebu</b><span>Consultations and talks</span></li>
+ </ul></div></div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Introducing Venusology</div><h2>Classical Chinese metaphysics, applied to real-world strategy</h2></div>
+    <p class="lead" style="max-width:52ch">Venusology is a modern consultancy that helps individuals, organisations and businesses optimise their environments, their people and their decision-making.</p></div>
+   <div class="pillars reveal" id="homePillars"></div>
+   <p class="center reveal" style="margin-top:30px"><a class="btn btn-line" href="#approach">Discover our approach</a></p>
+   <div class="perspectives reveal" id="persp" hidden></div>
+  </div>
+ </div>
+
+ <div class="band ivory">
+  <div class="wrap split">
+   <div class="frame reveal">
+    <div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-stage.webp" alt="Venus Wang-Lysiak presenting the Year of the Tiger at The St. Regis"><span class="lbl">On stage at The St. Regis</span></div>
+    <figure class="inset"><img loading="lazy" decoding="async" src="intro-tv.webp" alt="Venus Wang-Lysiak in a television interview"><figcaption>Television interview</figcaption></figure>
+   </div>
+   <div class="reveal">
+    <div class="kicker">Meet the founder</div>
+    <h2>Venus Wang: property, Feng Shui and Chinese metaphysics for over 20 years</h2>
+    <p class="lead">Venus grew up around real estate. As a child she tagged along to her mother's real estate course, and around the same age she met Master Pang, the Chinese Metaphysics master who has guided her ever since.</p>
+    <p>She studied Building and Real Estate Management, closed her first sale in 2001 and was named Top Rookie of the year by the Institute of Estate Agents at 21. Since 2006 she has given seminars and talks, and today she offers BaZi and Feng Shui consultations to individuals and corporate clients, with talks in Singapore, Manila and Cebu.</p>
+    <p>A consultant, speaker and media feature, she advises business owners, investors and leadership teams, and speaks regularly for corporate organisations, financial institutions and universities.</p>
+    <a class="btn btn-line" href="#about" style="margin-top:10px">Discover her story</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Our services</div><h2>Main services</h2></div><a class="btn btn-gold" href="#readings">2027 reading sessions</a></div>
+   <div class="hub reveal" id="homeHub"></div>
+   <div class="solutions reveal">
+    <a class="sol red" href="#corporate-feng-shui"><span class="han" aria-hidden="true">企</span><small>Corporate solutions</small><b>For organisations and leadership teams</b><span>Office layout, department zoning, leadership positioning, team compatibility and business timing.</span><em>Corporate Feng Shui →</em></a>
+    <a class="sol" href="#residential-feng-shui"><span class="han" aria-hidden="true">家</span><small>Residential solutions</small><b>For homeowners and families</b><span>Floor plan analysis, space planning, renovation guidance and element balancing for a home that supports you.</span><em>Residential Feng Shui →</em></a>
+   </div>
+  </div>
+ </div>
+
+ <div class="band redband">
+  <div class="wrap">
+   <div class="phil">
+    <div class="reveal">
+     <div class="kicker">The Venusology approach</div>
+     <h2>Understanding Yourself. Aligning Your Environment. Exploring Your Potential.</h2>
+    </div>
+    <div class="reveal">
+     <p>Venus describes Chinese Metaphysics as a question of nature and nurture. Your birth date and time describe your natural traits and the windows of opportunity and caution in your life. How you use that knowledge, and how you shape the spaces you live and work in, is up to you.</p>
+     <p>A consultation is a space for reflection: understanding your natural characteristics, noticing opportunities, and recognising the areas that may need more attention, so you can make more informed decisions.</p>
+     <blockquote class="big" style="margin-top:26px">“Metaphysics is an amazing treasure trove waiting to be unlocked.”<footer style="font:500 15px/1.4 var(--sans);color:var(--champ);margin-top:14px">Venus Wang-Lysiak</footer></blockquote>
+    </div>
+   </div>
+   <div class="elements reveal" id="elements"></div>
+  </div>
+ </div>
+
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Professional recognition</div><h2>In the press and on stage</h2></div><a class="btn btn-line" href="#media">View all media</a></div>
+   <div class="press reveal" id="homePress"></div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap cafe">
+   <div class="cafe-img reveal"><img loading="lazy" decoding="async" src="thumbs/peak.webp" alt="Venus Wang-Lysiak with a poodle at Venusology Cafe, from a Peak Media feature"></div>
+   <div class="reveal">
+    <div class="kicker">Discover our other business</div>
+    <h2>Venusology Cafe</h2>
+    <p class="lead">A vegetarian, pet-friendly cafe with indoor and outdoor seating. While your furry friends have fun, you can enjoy a meal made with love.</p>
+    <div class="beliefs"><span class="tag">Our pets are our family</span><span class="tag">Fresh, nutritious ingredients</span><span class="tag">Vegetarian and no kill</span></div>
+    <a class="btn btn-red" href="#lifestyle-events">Venusology Cafe events</a>
+    <p class="cafe-sep">The cafe is run separately from Venusology's consultancy, with its own contact details.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="band cta">
+  <div class="wrap">
+   <img loading="lazy" decoding="async" class="medal" src="logo.webp" alt="Venusology seal: Create the Future You Desire" width="150" height="150">
+   <h2>Your Journey Towards Greater Understanding Starts Here.</h2>
+   <p>Are you ready to take control of your life and future? Send Venus a message and her team will help you arrange a consultation.</p>
+   <div class="ctas"><a class="btn btn-gold" href="#contact">Get in touch with Venus</a></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section data-view="about" data-title="About Venusology and Founder Venus Wang | Venusology" data-desc="The story of Venus Wang-Lysiak: Singapore real estate specialist, Chinese Metaphysics and BaZi consultant, and founder of Venusology.">
+ <div class="phero"><span class="han" aria-hidden="true">道</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / About Venus</div><div class="kicker">About Venus</div><h1>About Venusology</h1><p class="lead">A modern consultancy specialising in Corporate Feng Shui and BaZi strategic alignment, founded by Venus Wang.</p></div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Our mission</div><h2>Optimising environments for long-term success</h2></div><p class="lead" style="max-width:52ch">Venusology helps organisations and individuals optimise their environments, people and timing in support of:</p></div>
+   <div class="mission reveal"><div><i>財</i><b>Wealth growth</b><span>Spaces and decisions aligned with your financial goals.</span></div><div><i>領</i><b>Leadership success</b><span>Leaders positioned, profiled and supported.</span></div><div><i>展</i><b>Long-term expansion</b><span>Timing and strategy for sustainable growth.</span></div></div>
+  </div>
+ </div>
+ <div class="band ivory">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="hero-main.webp" alt="Venus Wang, founder of Venusology" style="object-position:center top"></div></div>
+   <div class="reveal">
+    <div class="kicker">The founder</div>
+    <h2>Venus Wang</h2>
+    <ul class="creds">
+     <li>Over 20 years of experience in property, Feng Shui and Chinese metaphysics</li>
+     <li>Consultant, speaker and media feature</li>
+     <li>Television interviews and media appearances</li>
+     <li>Regular speaker for corporate organisations, financial institutions and universities</li>
+     <li>Advisor to business owners, investors and leadership teams</li>
+    </ul>
+    <div class="ctas" style="margin-top:22px"><a class="btn btn-gold" href="#contact">Book a consultation</a><a class="btn btn-line" href="#approach">Our approach</a></div>
+   </div>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-hero.webp" alt="Venus Wang-Lysiak" style="object-position:center top"></div></div>
+   <div class="reveal">
+    <div class="kicker">Introduction</div>
+    <h2>Two worlds, one purpose</h2>
+    <p class="lead">For more than two decades Venus has moved between two disciplines: Singapore real estate, where she built her career, and Chinese Metaphysics, which she has studied since her teens.</p>
+    <p>She brings them together in a practical way. Whether she is helping someone find a home or reading a BaZi chart, her focus is the same: understanding people, their strengths and their timing, so they can choose well.</p>
+    <p>As Tatler reported in 2024, she is a senior branch director at the real estate agency PropNex, and she gives BaZi consultations, talks and lectures alongside her property work.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Her journey</div><h2>From a childhood classroom to the stage</h2></div></div>
+   <ul class="timeline reveal" id="timeline"></ul>
+   <p class="ph-note">Sources: Venusology's original website, LUXUO (2021), Tatler (2024), Philstar (2025) and The Freeman (2026).</p>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Signature philosophy</div><h2>The 3 Hs</h2></div><p class="lead" style="max-width:48ch">The principles Venus lives and works by, in property and in Chinese Metaphysics alike.</p></div>
+   <div class="hs reveal">
+    <div class="h3card"><span class="big">H</span><small>Knowledge</small><h3>Head</h3><p>Continuous learning: keeping up with technical knowledge and the latest trends so every client benefits from real expertise.</p></div>
+    <div class="h3card"><span class="big">H</span><small>Service</small><h3>Hand</h3><p>Quality service delivered personally, with warm hands and attention to detail, going beyond what clients expect.</p></div>
+    <div class="h3card"><span class="big">H</span><small>Compassion</small><h3>Heart</h3><p>Combining the wisdom of Chinese Metaphysics with empathy and kindness, and putting the needs of others first.</p></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="band redband">
+  <div class="wrap phil">
+   <div class="reveal"><div class="kicker">Her approach</div><h2>Nature, nurture and informed choices</h2></div>
+   <div class="reveal">
+    <p>Venus sees Chinese Metaphysics as a way to understand “nature versus nurture”. A person's date and time of birth describe natural characteristics, and the periods that may bring opportunity or call for care.</p>
+    <p>Nurture is what you do with that knowledge. Her consultations focus on personal reflection and individual guidance: understanding your natural traits, identifying potential opportunities, and recognising the areas that may benefit from greater attention. It is a perspective to help you decide, not a fixed fate.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Media and recognition</div><h2>Featured by</h2></div><a class="btn btn-line" href="#media">All media</a></div>
+   <div class="press reveal" id="aboutPress"></div>
+  </div>
+ </div>
+ <div class="band cta"><div class="wrap"><h2>Ready to meet Venus?</h2><p>Send a short enquiry and Venus's team will get back to you.</p><div class="ctas"><a class="btn btn-gold" href="#contact">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section data-view="services" data-title="Services: BaZi, Feng Shui, Corporate Consultations & Seminars | Venusology" data-desc="BaZi and Chinese astrology, Feng Shui, corporate consultations, seminars and private talks with Venus Wang-Lysiak in Singapore, Manila and Cebu.">
+ <div class="phero"><span class="han" aria-hidden="true">風水</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Services</div><div class="kicker">Services</div><h1>Consultations rooted in Chinese Metaphysics</h1><p class="lead">Corporate Feng Shui, Residential Feng Shui, BaZi Destiny Analysis, yearly forecasting and education, each personal, confidential and explained in plain language.</p><nav class="subnav" aria-label="Services" id="svcNav"></nav></div>
+ </div>
+ <div class="band"><div class="wrap"><div class="head"><div><div class="kicker">Dedicated services</div><h2>Explore each service</h2></div></div><div class="hub" id="svcHub"></div></div></div>
+ <div class="band" style="padding-bottom:0"><div class="wrap"><p class="disclaimer">Consultations offer perspectives and guidance for reflection. They are not guaranteed predictions and do not promise financial, health or business outcomes. Formats, durations and fees are confirmed with each client when you enquire.</p></div></div>
+ <div id="svcList"></div>
+</section>
+
+<!-- ========== MEDIA ========== -->
+<section data-view="media" data-title="Media & Recognition | Venusology" data-desc="Venus Wang-Lysiak in LUXUO, Tatler, Philstar and The Freeman, plus talks with Shang Properties and Shangri-La Plaza and video appearances.">
+ <div class="phero"><span class="han" aria-hidden="true">名</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Media &amp; Recognition</div><div class="kicker">Media &amp; recognition</div><h1>Interviews, features and talks</h1><p class="lead">Selected coverage of Venus Wang-Lysiak, with links to the original publications.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Featured publications</div><h2>In the press</h2></div></div>
+   <div class="press" id="mediaPress"></div>
+  </div>
+ </div>
+
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Speaking and media</div><h2>Areas of recognition</h2></div></div>
+   <div class="topicsgrid"><div><b>Television interviews</b></div><div><b>Corporate workshops</b></div><div><b>Real estate &amp; investment strategy talks</b></div><div><b>Business &amp; wealth seminars</b></div><div><b>Sales performance &amp; team alignment training</b></div></div>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Trusted by</div><h2>Organisations Venus has worked with</h2></div></div>
+   <div class="logos"><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div></div>
+   <p class="ph-note" style="margin-top:14px">Placeholder for client approval: logos will be added once supplied by Venusology with permission to display them.</p>
+  </div>
+ </div>
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Speaking engagements</div><h2>Talks in Manila and Cebu</h2></div></div>
+   <div class="press" id="talks"></div>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Videos</div><h2>Watch Venus</h2></div><p class="lead" style="max-width:44ch">Feng Shui and Chinese zodiac predictions from past years, kept as a record. They are not current forecasts.</p></div>
+   <div class="vgrid" id="mgrid"></div>
+  </div>
+ </div>
+ <div class="band cta"><div class="wrap"><h2>Media and speaking enquiries</h2><p>For interviews, corporate talks or Chinese New Year presentations, contact Venus's team.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Seminar & Speaking Engagement">Enquire about an event</a></div></div></div>
+</section>
+
+<!-- ========== INSIGHTS ========== -->
+<section data-view="insights" data-title="Insights: BaZi, Feng Shui & Chinese Metaphysics Articles | Venusology" data-desc="Accessible articles on BaZi, Feng Shui, the Chinese zodiac, annual cycles and Venusology events.">
+ <div class="phero"><span class="han" aria-hidden="true">智</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Insights</div><div class="kicker">Insights</div><h1>Chinese Metaphysics, clearly explained</h1><p class="lead">Articles on BaZi, Feng Shui, annual cycles and Venusology events. Every article is dated, and yearly outlooks are kept only as a record of their year.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <div class="filters" id="filters" role="group" aria-label="Filter articles"></div>
+   <div class="agrid" id="agrid"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== ARTICLE (template) ========== -->
+<section data-view="article" data-title="Insights | Venusology" data-desc="An article from Venusology Insights.">
+ <div class="phero"><div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#insights">Insights</a></div><div class="kicker" id="aCat"></div><h1 id="aTitle"></h1><div class="byline" id="aBy"></div></div></div>
+ <div class="band"><div class="wrap"><article class="article" id="aBody"></article></div></div>
+ <div class="band ivory"><div class="wrap"><div class="head"><div><div class="kicker">Related articles</div><h2>Keep reading</h2></div></div><div class="agrid" id="aRel"></div></div></div>
+ <div class="band cta"><div class="wrap"><h2>Would you like a personal perspective?</h2><p>A consultation with Venus applies these ideas to your own chart, home or business.</p><div class="ctas"><a class="btn btn-gold" href="#contact">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section data-view="contact" data-title="Contact & Consultation Enquiries | Venusology" data-desc="Enquire about a BaZi, Feng Shui or corporate consultation, or a seminar with Venus Wang-Lysiak. WhatsApp +65 9328 1333 or +65 9368 1333.">
+ <div class="phero"><span class="han" aria-hidden="true">緣</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Contact</div><div class="kicker">Contact and enquiries</div><h1>Book a consultation</h1><p class="lead">Tell us what you are looking for. There is no commitment, and Venus's team will reply to arrange the details with you.</p></div>
+ </div>
+ <div class="band ivory">
+  <div class="wrap cgrid">
+   <form class="enq" id="enq" novalidate>
+    <h2 style="font-size:32px">Consultation enquiry</h2>
+    <div class="row">
+     <div class="f"><label for="fn">Full name</label><input id="fn" name="name" autocomplete="name" required></div>
+     <div class="f"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="row">
+     <div class="f"><label for="fp">Telephone</label><input id="fp" name="phone" type="tel" autocomplete="tel" required></div>
+     <div class="f"><label for="ft">Service of interest</label><select id="ft" name="type"><option>Corporate Feng Shui</option><option>Residential Feng Shui</option><option>BaZi Destiny Analysis</option><option>Yearly Forecast &amp; Strategic Planning</option><option>Education &amp; Training</option><option>BaZi &amp; Chinese Astrology</option><option>Feng Shui</option><option>Corporate Consultation</option><option>Seminar &amp; Speaking Engagement</option><option>BaZi Analysis + Tarot Readings</option><option>Annual Forecast 2027 (Light)</option><option>Annual Forecast 2027 (Comprehensive)</option><option>Detailed BaZi Report (Next 50 Years)</option><option>In-Depth Natal Chart Exploration</option><option>Private Course (BaZi / Tarot)</option><option>General Enquiry</option></select></div>
+    </div>
+    <div class="f"><label>Preferred contact method</label>
+     <div class="chips"><label><input type="radio" name="method" value="WhatsApp" checked> WhatsApp</label><label><input type="radio" name="method" value="Phone call"> Phone call</label></div></div>
+    <div class="f"><label for="fm">Message</label><textarea id="fm" name="msg" placeholder="For example: a new home, a career decision, or a talk for my company."></textarea></div>
+    <div class="f"><label class="chips" style="display:flex"><span style="display:inline-flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px"><input type="checkbox" id="fc" required style="margin-top:5px;accent-color:#8B1E24"> I agree that Venusology may use these details to reply to my enquiry, as described in the <a href="#privacy">privacy notice</a>.</span></label></div>
+    <button class="btn btn-gold" type="submit" style="width:100%">Send my enquiry</button>
+    <p id="err" role="alert" style="color:var(--red);font-size:14px;margin:12px 0 0"></p>
+    <div class="ok" id="ok" role="status">
+     <h3>Thank you. Your enquiry is ready to send.</h3>
+     <p style="color:var(--muted)">Tap below to send it to Venus on WhatsApp with your details already filled in. Her team will reply to confirm the next steps.</p>
+     <a class="btn btn-red" id="waLink" href="https://wa.me/6593681333" target="_blank" rel="noopener">Send on WhatsApp</a>
+    </div>
+   </form>
+   <aside class="side">
+    <div class="info">
+     <h3>Contact Venus</h3>
+     <dl>
+      <dt>WhatsApp or call</dt><dd><a href="https://wa.me/6593281333" target="_blank" rel="noopener">+65 9328 1333</a><br><a href="https://wa.me/6593681333" target="_blank" rel="noopener">+65 9368 1333</a></dd>
+      <dt>Instagram (follow or DM)</dt><dd><a href="https://www.instagram.com/venusology3/" target="_blank" rel="noopener">@venusology3</a></dd>
+      <dt>Phone call</dt><dd><a href="tel:+6593681333">+65 9368 1333</a></dd><dt>Email</dt><dd><a href="mailto:Venuswang@ymail.com">Venuswang@ymail.com</a><br><a href="mailto:alexandrelysiak85@gmail.com">alexandrelysiak85@gmail.com</a></dd><dt>Address</dt><dd>Blk 314 Tanglin Road #01-22<br>Singapore 247977</dd><dt>Also in</dt><dd>Manila and Cebu, for talks and consultations</dd>
+     </dl>
+    </div>
+    <div class="mini">
+     <h3 style="font-size:21px">What happens next</h3>
+     <ol>
+      <li>Venus's team reads your enquiry and replies by your preferred method.</li>
+      <li>Together you confirm the consultation type, format and a suitable time.</li>
+      <li>For a BaZi reading you will be asked for your date, time and place of birth.</li>
+      <li>You meet Venus for your consultation.</li>
+     </ol>
+    </div>
+   </aside>
+  </div>
+ </div>
+ <div class="band" id="connect">
+  <div class="wrap connect">
+   <figure class="cimg reveal"><img loading="lazy" decoding="async" src="connect.webp" alt="Let's stay connected: follow @venusology3 on Instagram, WhatsApp +65 9328 1333 or +65 9368 1333" width="1170" height="650"></figure>
+   <div class="reveal">
+    <div class="kicker">Let's stay connected</div>
+    <h2>Interviews and private consultations</h2>
+    <p class="lead">For private consultations, interviews and media enquiries, message Venus on WhatsApp or send a DM on Instagram.</p>
+    <p class="topics">Feng Shui · BaZi · Property · Auspicious Living</p>
+    <div class="clist" id="clist"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== CAFE ========== -->
+<section data-view="cafe" data-title="Venusology Cafe | Vegetarian, Pet-Friendly Cafe in Tanglin" data-desc="Venusology Cafe is a vegetarian, pet-friendly cafe in Singapore that also hosts events.">
+ <div class="phero"><span class="han" aria-hidden="true">素</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#events">Events</a> / <a href="#lifestyle-events">Lifestyle Events</a> / Venusology Cafe</div><div class="kicker">Lifestyle Events</div><h1>Venusology Cafe</h1><p class="lead">A cosy vegetarian cafe with indoor and outdoor seating, where pets are part of the family.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap cafe">
+   <div class="cafe-img"><img loading="lazy" decoding="async" src="thumbs/peak.webp" alt="Venus Wang-Lysiak at Venusology Cafe, from a Peak Media feature"></div>
+   <div>
+    <h2>Food made with love, for you and your furry friends</h2>
+    <p class="lead">Venusology Cafe is a vegetarian, pet-friendly cafe in Singapore. Humans and their companions can relax and socialise, indoors or outdoors.</p>
+    <div class="beliefs"><span class="tag">Our pets are our family</span><span class="tag">Fresh, nutritious ingredients are key</span><span class="tag">Vegetarian and no kill</span></div>
+    <p>Vegan diners can ask for dishes to be adapted. The cafe also hosts events and has spaces available.</p>
+    <a class="btn btn-line" href="https://www.youtube.com/results?search_query=Astrologist+Opens+a+Pet+Friendly+Cafe+Venusology+Cafe+Peak+Media" target="_blank" rel="noopener">Watch the Peak Media feature</a>
+   </div>
+  </div>
+ </div>
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="cities">
+    <div class="city red"><span class="han" aria-hidden="true">店</span><h3>Visit the cafe</h3>
+     <dl><dt>Cafe phone</dt><dd><a href="tel:+6593689050" style="color:#fff">+65 9368 9050</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/venusology_cafe/" target="_blank" rel="noopener" style="color:#fff">@venusology_cafe</a></dd><dt>Email</dt><dd><a href="mailto:venusologycafesg@gmail.com" style="color:#fff">venusologycafesg@gmail.com</a></dd></dl></div>
+    <div class="city"><span class="han" aria-hidden="true">友</span><h3>Follow the cafe</h3><p>Menus, events and news are shared on the cafe's own pages.</p>
+     <div class="clist"><a class="crow" href="https://www.instagram.com/venusology_cafe/" target="_blank" rel="noopener"><span class="ci" data-i="ig"></span><span><small>Instagram</small><b>@venusology_cafe</b></span></a><a class="crow" href="https://www.facebook.com/Venusology318A" target="_blank" rel="noopener"><span class="ci" data-i="fb"></span><span><small>Facebook</small><b>Venusology Cafe</b></span></a></div></div>
+   </div>
+   <p class="ph-note" style="margin-top:18px">Opening hours: please check the cafe's Instagram or call before visiting.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ========== APPROACH ========== -->
+<section data-view="approach" data-title="Our Approach: Space, People and Timing | Venusology" data-desc="Venusology's framework: Feng Shui for space, BaZi for people and strategic timing for execution, integrated into one strategy.">
+ <div class="phero"><span class="han" aria-hidden="true">天地人</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Our Approach</div><div class="kicker">Our approach</div><h1>Space, People and Timing</h1><p class="lead">Three pillars of classical Chinese metaphysics, integrated into one strategic framework.</p></div>
+ </div>
+ <div class="band"><div class="wrap"><div class="pillars big" id="approachPillars"></div></div></div>
+ <div class="band ivory">
+  <div class="wrap split">
+   <div class="venn reveal" aria-hidden="true"><span class="c1">Space</span><span class="c2">People</span><span class="c3">Timing</span><b>Alignment</b></div>
+   <div class="reveal">
+    <div class="kicker">How the pillars work together</div>
+    <h2>One framework, not three separate services</h2>
+    <p class="lead">A well-designed office does little if the wrong people sit in the key seats, and the right team can still struggle when decisions are badly timed.</p>
+    <p>Venusology looks at the three together. Feng Shui shapes the environment, BaZi clarifies the strengths and dynamics of the people in it, and timing guides when to act. The intended value is clearer decisions, better-aligned teams and environments that support growth.</p>
+    <a class="btn btn-gold" href="#contact">Book a consultation</a>
+   </div>
+  </div>
+ </div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">These are traditional frameworks offered as perspectives to support your own judgement; they are not scientifically proven and no outcome is guaranteed.</p></div></div>
+</section>
+
+<!-- ========== CORPORATE-FENG-SHUI ========== -->
+<section data-view="corporate-feng-shui" data-title="Corporate Feng Shui | Venusology" data-desc="Corporate Feng Shui by Venusology: office layout planning, department zoning, leadership positioning, Flying Star charts and Qi flow optimisation.">
+ <div class="phero"><span class="han" aria-hidden="true">企</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#services">Services</a> / Corporate Feng Shui</div><div class="kicker">Corporate Feng Shui</div><h1>Corporate Feng Shui</h1><p class="lead">Workplaces designed to support decision-making, productivity, team alignment and growth.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-stage.webp" alt="Venus Wang speaking to a corporate audience" style="object-position:center 20%"></div></div>
+   <div class="reveal"><h2>Aligning your workplace with your business</h2><p class="lead">Corporate Feng Shui applies classical principles of space and direction to offices and commercial premises, combined with the BaZi of the people who lead and work there.</p><p>Venus draws on over 20 years in property and metaphysics to plan layouts that serve how your organisation actually works.</p><a class="btn btn-gold" href="#contact" data-type="Corporate Feng Shui">Corporate enquiries</a></div>
+  </div>
+ </div>
+ <div class="band ivory"><div class="wrap"><div class="lists three" style="margin:0"><div><h4>Core services</h4><ul><li>Full office layout planning</li><li>Department zoning</li><li>Leadership office positioning</li><li>Staff seating allocation</li><li>Directional alignment based on BaZi</li><li>Entrance and Qi flow optimisation</li><li>Meeting room optimisation</li></ul></div><div><h4>Advanced components</h4><ul><li>Flying Star chart plotting</li><li>External environment assessment</li><li>Business activation sectors</li></ul></div><div><h4>Ideal for</h4><ul><li>Business owners and founders</li><li>Leadership teams</li><li>Companies opening, moving or renovating offices</li><li>Retail and commercial premises</li></ul></div></div></div></div>
+ <div class="band redband"><div class="wrap phil"><div class="reveal"><div class="kicker">The value</div><h2>Decision-making, productivity, team alignment and revenue growth</h2></div><div class="reveal"><p>The intended value of Corporate Feng Shui is an environment that supports clear decision-making, productive teams and alignment between people and purpose, as a foundation for revenue growth.</p><p>Recommendations are practical and are discussed with your team before implementation.</p></div></div></div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">Feng Shui and BaZi are traditional Chinese frameworks, offered as perspectives to support your own judgement. They are not scientifically proven methods, and no financial, health or business result is guaranteed.</p></div></div>
+ <div class="band cta"><div class="wrap"><h2>Ready to begin?</h2><p>Send an enquiry and Venus's team will reply to arrange the details.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Corporate Feng Shui">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== RESIDENTIAL-FENG-SHUI ========== -->
+<section data-view="residential-feng-shui" data-title="Residential Feng Shui | Venusology" data-desc="Residential Feng Shui by Venusology: floor plan analysis, space planning, bed, desk and stove positioning, element balancing and renovation guidance.">
+ <div class="phero"><span class="han" aria-hidden="true">家</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#services">Services</a> / Residential Feng Shui</div><div class="kicker">Residential Feng Shui</div><h1>Residential Feng Shui</h1><p class="lead">A home that supports harmony, stability and long-term wellbeing.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-hero.webp" alt="Venus Wang" style="object-position:center 20%"></div></div>
+   <div class="reveal"><h2>Your home, thoughtfully aligned</h2><p class="lead">Residential Feng Shui looks at how your home is laid out, oriented and furnished, and how it supports the people who live in it.</p><p>Whether you are buying, renovating or simply want your current home to feel right, Venus brings a property specialist’s practical eye to every recommendation.</p><a class="btn btn-gold" href="#contact" data-type="Residential Feng Shui">Enquire about Residential Feng Shui</a></div>
+  </div>
+ </div>
+ <div class="band ivory"><div class="wrap"><div class="lists three" style="margin:0"><div><h4>The service includes</h4><ul><li>Floor plan analysis</li><li>Space planning</li><li>Bed, desk and stove positioning</li><li>Directional alignment</li><li>Colour palette and element balancing</li></ul></div><div><h4>Also covered</h4><ul><li>Renovation guidance</li><li>Furniture and décor placement</li><li>Wealth, relationship and health sector activation</li></ul></div><div><h4>Ideal for</h4><ul><li>Homeowners and tenants</li><li>Families planning a move or renovation</li><li>Property buyers comparing options</li><li>Anyone wanting a more harmonious home</li></ul></div></div></div></div>
+ <div class="band redband"><div class="wrap phil"><div class="reveal"><div class="kicker">The value</div><h2>Harmony, stability and long-term wellbeing</h2></div><div class="reveal"><p>A home that feels balanced supports rest, relationships and focus. The aim is practical: arrangements and choices that help your household feel settled and supported over the long term.</p></div></div></div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">Feng Shui and BaZi are traditional Chinese frameworks, offered as perspectives to support your own judgement. They are not scientifically proven methods, and no financial, health or business result is guaranteed.</p></div></div>
+ <div class="band cta"><div class="wrap"><h2>Ready to begin?</h2><p>Send an enquiry and Venus's team will reply to arrange the details.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Residential Feng Shui">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== BAZI-ANALYSIS ========== -->
+<section data-view="bazi-analysis" data-title="BaZi Destiny Analysis | Venusology" data-desc="BaZi Destiny Analysis by Venusology: personal life blueprint, leadership profiling, hiring and team compatibility, business partner alignment.">
+ <div class="phero"><span class="han" aria-hidden="true">命</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#services">Services</a> / BaZi Destiny Analysis</div><div class="kicker">BaZi Destiny Analysis</div><h1>BaZi Destiny Analysis</h1><p class="lead">Individual destiny analysis and strategic alignment for people and teams.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="svcart reveal"><svg viewBox="0 0 120 120"><use href="#i-pillars"/></svg><span class="tag">Four Pillars of Destiny</span></div>
+   <div class="reveal"><h2>Understanding people, strategically</h2><p class="lead">BaZi, the Four Pillars of Destiny, reads the year, month, day and hour of birth to describe a person’s natural characteristics, strengths and life phases.</p><p>Venusology uses BaZi both for personal clarity and as a strategic tool for leaders, teams and partnerships.</p><a class="btn btn-gold" href="#contact" data-type="BaZi Destiny Analysis">Enquire about BaZi analysis</a></div>
+  </div>
+ </div>
+ <div class="band ivory"><div class="wrap"><div class="lists three" style="margin:0"><div><h4>The analysis covers</h4><ul><li>Personal life blueprint analysis</li><li>Leadership profiling</li><li>Hiring and team compatibility</li><li>Business partner alignment</li><li>Decision-making support</li></ul></div><div><h4>Who it is for</h4><ul><li>Individuals seeking self-understanding</li><li>Founders and executives</li><li>HR and leadership teams</li><li>Business partners and investors</li></ul></div><div><h4>What you need</h4><ul><li>Date of birth</li><li>Time of birth, as accurately as possible</li><li>Place of birth</li></ul></div></div></div></div>
+ <div class="band redband"><div class="wrap phil"><div class="reveal"><div class="kicker">The value</div><h2>Clarity on people, roles and partnerships</h2></div><div class="reveal"><p>Understanding natural tendencies helps people choose roles that suit them, helps leaders build complementary teams, and helps partners understand how they work together.</p></div></div></div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">Feng Shui and BaZi are traditional Chinese frameworks, offered as perspectives to support your own judgement. They are not scientifically proven methods, and no financial, health or business result is guaranteed.</p></div></div>
+ <div class="band cta"><div class="wrap"><h2>Ready to begin?</h2><p>Send an enquiry and Venus's team will reply to arrange the details.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="BaZi Destiny Analysis">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== YEARLY-FORECAST ========== -->
+<section data-view="yearly-forecast" data-title="Yearly Forecast & Strategic Planning | Venusology" data-desc="Venusology yearly forecast and strategic planning: a personalised yearly roadmap, key opportunities, caution periods and monthly strategic guidance.">
+ <div class="phero"><span class="han" aria-hidden="true">年</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#services">Services</a> / Yearly Forecast</div><div class="kicker">Yearly Forecast</div><h1>Yearly Forecast &amp; Strategic Planning</h1><p class="lead">A personalised roadmap for the year ahead.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="svcart reveal"><svg viewBox="0 0 120 120"><use href="#i-compass"/></svg><span class="tag">Personalised yearly roadmap</span></div>
+   <div class="reveal"><h2>Plan your year with intention</h2><p class="lead">Each year brings a different energy. The yearly forecast relates it to your own chart, so you can plan career, business and personal decisions with more awareness.</p><p>See also the <a href="#readings">2027 reading sessions</a> for the Light and Comprehensive annual forecasts.</p><a class="btn btn-gold" href="#contact" data-type="Yearly Forecast & Strategic Planning">Enquire about the yearly forecast</a></div>
+  </div>
+ </div>
+ <div class="band ivory"><div class="wrap"><div class="lists three" style="margin:0"><div><h4>Areas covered</h4><ul><li>Career and business</li><li>Wealth opportunities</li><li>Investments and property decisions</li><li>Relationships and partnerships</li><li>Health considerations</li></ul></div><div><h4>The programme</h4><ul><li>Personalised yearly roadmap</li><li>Key opportunities and caution periods</li><li>Monthly strategic guidance</li></ul></div><div><h4>Ideal for</h4><ul><li>Business owners planning the year</li><li>Professionals and investors</li><li>Anyone facing important decisions</li></ul></div></div></div></div>
+ <div class="band redband"><div class="wrap phil"><div class="reveal"><div class="kicker">The value</div><h2>Awareness of opportunities and caution periods</h2></div><div class="reveal"><p>A forecast is a planning aid: it highlights periods that may favour action and periods that may call for care, to be weighed alongside your own information and advice.</p></div></div></div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">Feng Shui and BaZi are traditional Chinese frameworks, offered as perspectives to support your own judgement. They are not scientifically proven methods, and no financial, health or business result is guaranteed.</p></div></div>
+ <div class="band cta"><div class="wrap"><h2>Ready to begin?</h2><p>Send an enquiry and Venus's team will reply to arrange the details.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Yearly Forecast & Strategic Planning">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== EDUCATION ========== -->
+<section data-view="education" data-title="Education & Training | Venusology" data-desc="Venusology education and training: BaZi courses, practical Feng Shui courses, corporate workshops and professional training sessions.">
+ <div class="phero"><span class="han" aria-hidden="true">學</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / <a href="#services">Services</a> / Education &amp; Training</div><div class="kicker">Education &amp; Training</div><h1>Education &amp; Training</h1><p class="lead">Courses and workshops to understand and apply BaZi and Feng Shui yourself.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-stage.webp" alt="Venus Wang teaching on stage" style="object-position:center 20%"></div></div>
+   <div class="reveal"><h2>Learn from a practitioner</h2><p class="lead">Venus has given seminars and talks since 2006. Her courses and workshops focus on practical understanding you can apply at work and at home.</p><p>Private BaZi and Tarot courses for small groups of 2 to 3 people are listed in the <a href="#readings">2027 reading sessions</a>.</p><a class="btn btn-gold" href="#contact" data-type="Education & Training">Enquire about courses and training</a></div>
+  </div>
+ </div>
+ <div class="band ivory"><div class="wrap"><div class="lists three" style="margin:0"><div><h4>Offerings</h4><ul><li>BaZi courses</li><li>Practical Feng Shui courses</li><li>Corporate workshops</li><li>Professional training sessions</li><li>Wealth and business strategy integration</li></ul></div><div><h4>Target audiences</h4><ul><li>Business owners</li><li>Professionals</li><li>Investors</li><li>Corporate teams</li></ul></div><div><h4>Formats</h4><ul><li>Small private groups</li><li>In-house corporate sessions</li><li>Talks and seminars</li><li>Dates announced on the Events page</li></ul></div></div></div></div>
+ <div class="band redband"><div class="wrap phil"><div class="reveal"><div class="kicker">The value</div><h2>Knowledge you can use</h2></div><div class="reveal"><p>Participants leave with frameworks they can apply to their own decisions, teams and spaces, with notes and resources for continued learning.</p><p><a class="btn btn-gold" href="#events" style="margin-top:8px">See events</a></p></div></div></div>
+ <div class="band" style="padding:40px 0"><div class="wrap"><p class="disclaimer">Feng Shui and BaZi are traditional Chinese frameworks, offered as perspectives to support your own judgement. They are not scientifically proven methods, and no financial, health or business result is guaranteed.</p></div></div>
+ <div class="band cta"><div class="wrap"><h2>Ready to begin?</h2><p>Send an enquiry and Venus's team will reply to arrange the details.</p><div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Education & Training">Book a consultation</a></div></div></div>
+</section>
+
+<!-- ========== READINGS ========== -->
+<section data-view="readings" data-title="2027 Reading Sessions: BaZi, Tarot, Annual Forecast & Feng Shui | Venusology" data-desc="Venusology's 2027 reading sessions: corporate consultations, BaZi and Tarot readings, annual forecasts, detailed BaZi reports, private courses and Feng Shui.">
+ <div class="phero"><span class="han" aria-hidden="true">運</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Reading Sessions</div><div class="kicker">2027 services</div><h1>Reading sessions with Venusology</h1><p class="lead">Ancient wisdom · Modern life · A brighter tomorrow. People, spaces, timing and opportunities.</p></div>
+ </div>
+ <div class="band" style="padding-bottom:30px"><div class="wrap"><p class="lead" style="max-width:none;text-align:center;margin:0 auto;max-width:860px">With Venusology, the timeless wisdom of BaZi, Feng Shui and Metaphysics is applied to real life. Gain clarity on your strengths, opportunities and life direction, optimise your spaces for greater harmony, and choose the right timing to unlock new possibilities: practical, insightful and actionable guidance for a balanced and fulfilling future.</p></div></div>
+ <div class="band ivory" style="padding-top:40px"><div class="wrap"><div class="rsgrid"><article class="rs reveal"><div class="rsimg"><img src="rs/s1.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">01</span><div><h3>Corporate Consultation</h3><small>Align people, spaces & strategy</small></div></div><ul><li>In-depth analysis of the company chart, founder and key players</li><li>Strengths, challenges and business direction</li><li>Auspicious office layout, departmental planning and leadership rooms</li><li>Seating arrangement based on individual charts</li><li>Enhancing team synergy and productivity</li><li>Practical recommendations and implementation guide</li></ul><a class="more" href="#contact" data-type="Corporate Consultation">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s2.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">02</span><div><h3>BaZi Analysis + Tarot Readings</h3><small>Know yourself. Create your advantage.</small></div></div><ul><li>In-depth analysis of your date of birth (BaZi)</li><li>Personality, strengths, weaknesses and life themes</li><li>Career, wealth, relationships, health and opportunity timing</li><li>General or specific questions with Tarot for additional clarity</li><li>Practical advice and actionable steps</li></ul><a class="more" href="#contact" data-type="BaZi Analysis + Tarot Readings">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s3.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">03</span><div><h3>Annual Forecast 2027 (Light)</h3><small>Key insights for the year ahead</small></div></div><ul><li>Analysis of your natal chart and how 2027 energies influence you</li><li>Key opportunities and areas to take note of</li><li>Auspicious months, key do’s and don’ts</li><li>Outlook for your animal zodiac sign</li></ul><a class="more" href="#contact" data-type="Annual Forecast 2027 (Light)">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s4.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">04</span><div><h3>Annual Forecast 2027 (Comprehensive)</h3><small>A deeper look into your year</small></div></div><ul><li>Detailed analysis with monthly forecasts</li><li>Wealth, career, relationships, health and key timing</li><li>Personalised recommendations for decision making</li><li>Best dates for business, meetings, investments, marriage and important events</li><li>Includes a mini BaZi class to understand your chart and its interactions</li></ul><a class="more" href="#contact" data-type="Annual Forecast 2027 (Comprehensive)">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s5.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">05</span><div><h3>Detailed BaZi Report (Next 50 Years)</h3><small>Your life blueprint decoded</small></div></div><ul><li>Comprehensive profiling of your personal chart</li><li>10-year luck cycles: career, wealth, relationship and health analysis</li><li>Compatibility insights for spouse, family and business partners</li><li>Best career and health directions</li><li>Guidance on key life decisions and what to avoid</li><li>Detailed report for easy reference</li></ul><a class="more" href="#contact" data-type="Detailed BaZi Report (Next 50 Years)">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s6.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">06</span><div><h3>In-Depth Natal Chart Exploration</h3><small>A complete understanding of your destiny</small></div></div><ul><li>Full life analysis of your BaZi chart (next 50 years)</li><li>Detailed exploration of the 5 life components (intellect, body, output, wealth and power)</li><li>Hidden stars, life map and key turning points</li><li>Internal and external perception analysis</li><li>Auspicious timing and dates for important decisions</li><li>Comprehensive report with practical guidance</li></ul><a class="more" href="#contact" data-type="In-Depth Natal Chart Exploration">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s7.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">07</span><div><h3>Private Course (BaZi / Tarot)</h3><small>Learn. Empower. Apply.</small></div></div><ul><li>Understand the fundamentals of BaZi or Tarot</li><li>Learn to read charts for yourself and others</li><li>Practical techniques for career, relationships, health and decision making</li><li>Small group (max 2 to 3 people) for a focused experience</li><li>Take-home notes and resources for continued learning</li></ul><a class="more" href="#contact" data-type="Private Course (BaZi / Tarot)">Book this session</a></div></article><article class="rs reveal"><div class="rsimg"><img src="rs/s8.webp" alt="" loading="lazy"></div><div class="rsbody"><div class="rshead"><span class="rsn">08</span><div><h3>Feng Shui Consultation</h3><small>Harmonious spaces. Brighter opportunities.</small></div></div><ul><li>Home or office site visit and plan analysis</li><li>Layout optimisation for wealth, health and relationships</li><li>Selection of auspicious directions, colours and elements</li><li>Comparison of different plans (property purchase, renovation or rental)</li><li>On-site consultation with practical solutions</li><li>Tailored recommendations based on your chart</li></ul><a class="more" href="#contact" data-type="Feng Shui Consultation">Book this session</a></div></article></div>
+  <div class="values4 reveal">
+   <div><b>Personalised approach</b><span>Tailored to your unique chart and life goals</span></div>
+   <div><b>Practical &amp; actionable</b><span>Turn insights into real results in your daily life</span></div>
+   <div><b>Experienced &amp; trusted</b><span>Years of experience with individuals and corporations</span></div>
+   <div><b>Support beyond the consultation</b><span>Guidance to help you grow, thrive and stay aligned</span></div>
+  </div>
+  <p class="disclaimer" style="margin-top:28px">Readings offer perspectives and guidance; they are not guaranteed predictions. Fees and session lengths are confirmed when you book.</p>
+ </div></div>
+ <div class="band cta"><div class="wrap"><img loading="lazy" decoding="async" class="medal" src="logo.webp" alt="" width="150" height="150"><h2>Align Your Energy, Create a Brighter Tomorrow</h2><p>Book your session. Let's create the future you desire.</p><div class="ctas"><a class="btn btn-gold" href="https://wa.me/6593681333?text=Hello%20Venus%2C%20I%20would%20like%20to%20book%20a%202027%20reading%20session." target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn btn-ghost" href="#contact">Send an enquiry</a></div></div></div>
+</section>
+
+<!-- ========== EVENTS ========== -->
+<section data-view="events" data-title="Events, Seminars & Talks | Venusology" data-desc="Seminars, Chinese New Year talks and private events with Venus Wang-Lysiak in Singapore, Manila and Cebu.">
+ <div class="phero"><span class="han" aria-hidden="true">會</span>
+  <div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Events</div><div class="kicker">Events</div><h1>Seminars, talks and gatherings</h1><p class="lead">Venus has given seminars and talks since 2006, from private groups to Chinese New Year events in Manila and Cebu.</p></div>
+ </div>
+ <div class="band">
+  <div class="wrap split">
+   <div class="frame reveal"><div class="photo"><img loading="lazy" decoding="async" class="pimg" src="intro-stage.webp" alt="Venus Wang-Lysiak presenting at The St. Regis"><span class="lbl">On stage at The St. Regis</span></div></div>
+   <div class="reveal">
+    <div class="kicker">Upcoming events</div>
+    <h2>New dates will be announced here</h2>
+    <p class="lead">Talks, seminars and private sessions are announced on this page and on Instagram. Follow <a href="https://www.instagram.com/venusology3/" target="_blank" rel="noopener">@venusology3</a> to hear first.</p>
+    <p>Would you like Venus to speak at your company, club or Chinese New Year celebration? Formats include private group sessions, corporate events, educational talks and Chinese New Year presentations, confirmed when you enquire.</p>
+    <div class="ctas"><a class="btn btn-gold" href="#contact" data-type="Seminar &amp; Speaking Engagement">Enquire about an event</a><a class="btn btn-line" href="#seminars">Seminars &amp; talks</a></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="band" id="corporate-events">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Events</div><h2>Corporate Events</h2></div><p class="lead" style="max-width:52ch">Talks, seminars and Feng Shui and BaZi sessions for companies, financial institutions and universities.</p></div>
+   <div class="evgrid" id="corpEvents"><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div></div>
+   <div class="ctas" style="margin-top:26px"><a class="btn btn-gold" href="#contact" data-type="Seminar &amp; Speaking Engagement">Enquire about a corporate event</a></div>
+  </div>
+ </div>
+ <div class="band ivory" id="lifestyle-events">
+  <div class="wrap">
+   <div class="head reveal"><div><div class="kicker">Events</div><h2>Lifestyle Events</h2></div><p class="lead" style="max-width:52ch">Celebrations, gatherings and special occasions with Venus and the Venusology community.</p></div>
+   <div class="cafe evcafe reveal">
+    <div class="cafe-img"><img loading="lazy" decoding="async" src="thumbs/peak.webp" alt="Venus Wang-Lysiak at Venusology Cafe, from a Peak Media feature"></div>
+    <div>
+     <div class="kicker">Venue</div>
+     <h3 style="font-size:28px">Venusology Cafe</h3>
+     <p>A vegetarian, pet-friendly cafe with indoor and outdoor seating, where pets are part of the family. The cafe also hosts events and has spaces available.</p>
+     <ul class="evc"><li><span>Instagram</span><a href="https://www.instagram.com/venusology_cafe/" target="_blank" rel="noopener">@venusology_cafe</a></li><li><span>Phone</span><a href="tel:+6593689050">+65 9368 9050</a></li></ul>
+     <a class="btn btn-red" href="#cafe">Discover the cafe</a>
+    </div>
+   </div>
+   <div class="evgrid" id="lifeEvents" style="margin-top:34px"><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div><div class="evslot"><span>Coming soon</span><small>Event details to be added</small></div></div>
+  </div>
+ </div>
+ <div class="band ivory">
+  <div class="wrap">
+   <div class="head"><div><div class="kicker">Past events</div><h2>Recent talks</h2></div></div>
+   <div class="press" id="pastEvents"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== LEGAL ========== -->
+<section data-view="legal" data-title="Privacy Notice & Terms | Venusology" data-desc="Privacy notice and terms of use for the Venusology website.">
+ <div class="phero"><div class="wrap"><div class="crumbs"><a href="#home">Home</a> / Privacy &amp; Terms</div><h1>Privacy notice and terms</h1></div></div>
+ <div class="band"><div class="wrap legal">
+  <h2 id="privacy">Privacy notice</h2>
+  <p>When you send an enquiry, Venusology uses your name, email, telephone number and message only to reply to you and to arrange a consultation or event. For a BaZi reading you may share your date, time and place of birth; these are used only for your reading.</p>
+  <p>Your details are not sold or shared with third parties for marketing. Enquiries sent through WhatsApp are also subject to WhatsApp's own privacy policy. You can ask Venusology at any time to see, correct or delete the details it holds about you by contacting +65 9368 1333.</p>
+  <h2 id="terms">Terms of use</h2>
+  <p>The content of this website is for general information. Chinese Metaphysics consultations, articles and talks offer perspectives for reflection and are not a substitute for professional financial, legal, medical or property advice. No particular outcome is promised.</p>
+  <p>Articles that discuss a specific year reflect that year only. Media features belong to their original publishers and are linked to their original sources.</p>
+  <p class="ph-note">Last updated 13 December 2026. To be reviewed by Venusology before launch.</p>
+ </div></div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap fgrid">
+  <div>
+   <a class="logo" href="#home"><img loading="lazy" decoding="async" src="logo.webp" alt="" width="54" height="54"><span><b>Venusology</b><small>Create the Future You Desire</small></span></a>
+   <p><b style="color:var(--gold)">Aligning Wealth &amp; Strategy.</b> A Singapore-based consultancy combining classical Chinese metaphysics with real-world strategy: Corporate and Residential Feng Shui, BaZi and timing.</p>
+   <div class="social">
+    <a href="https://www.instagram.com/venusology3/" target="_blank" rel="noopener" aria-label="Venus on Instagram" data-i="ig"></a>
+    <a href="https://www.facebook.com/venuslysiak" target="_blank" rel="noopener" aria-label="Venus on Facebook" data-i="fb"></a>
+    <a href="https://wa.me/6593681333" target="_blank" rel="noopener" aria-label="WhatsApp Venus" data-i="wa"></a><a href="mailto:Venuswang@ymail.com" aria-label="Email Venus" data-i="mail"></a>
+   </div>
+  </div>
+  <div><h4>Explore</h4><ul><li><a href="#about">About Venus</a></li><li><a href="#services">Services</a></li><li><a href="#readings">Reading Sessions</a></li><li><a href="#events">Events</a></li><li><a href="#media">Media &amp; Recognition</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Services</h4><ul id="fSvc"></ul><h4 style="margin-top:22px">Media</h4><ul><li><a href="https://www.luxuo.com/properties/luxury-locations/venus-wang-on-a-mission-to-find-homes-and-not-houses.html" target="_blank" rel="noopener">LUXUO</a></li><li><a href="https://www.tatlerasia.com/lifestyle/entertainment/feng-shui-and-ba-zi-masters-modernising-the-craft" target="_blank" rel="noopener">Tatler</a></li><li><a href="https://www.philstar.com/lifestyle/2025/01/30/2417759/expect-lot-changes-technology-culture-and-society-says-feng-shui-expert" target="_blank" rel="noopener">Philstar</a></li></ul></div>
+  <div><h4>Consultations</h4><ul><li>Blk 314 Tanglin Road #01-22, Singapore 247977</li><li><a href="mailto:Venuswang@ymail.com">Venuswang@ymail.com</a></li><li><a href="mailto:alexandrelysiak85@gmail.com">alexandrelysiak85@gmail.com</a></li><li><a href="https://wa.me/6593281333" target="_blank" rel="noopener">+65 9328 1333</a></li><li><a href="https://wa.me/6593681333" target="_blank" rel="noopener">+65 9368 1333</a></li><li><a href="https://www.instagram.com/venusology3/" target="_blank" rel="noopener">@venusology3</a></li></ul>
+   <h4 style="margin-top:22px">Venusology Cafe</h4><ul><li><a href="tel:+6593689050">+65 9368 9050</a></li><li><a href="https://www.instagram.com/venusology_cafe/" target="_blank" rel="noopener">@venusology_cafe</a></li></ul></div>
+ </div>
+ <div class="wrap fbot"><span>© <span id="yr"></span> Venusology. All rights reserved.</span><nav><a href="#privacy">Privacy notice</a><a href="#terms">Terms</a></nav></div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ICON={
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>',
+ fb:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg>',
+ tel:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>',
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>'
+};
+
+const PILLARS=[
+ {k:'Space',sys:'Feng Shui',han:'地',id:'corporate-feng-shui',d:'Optimising the environments where you live and work.',li:['Spatial planning and layout optimisation','Energy mapping and sector activation','Wealth, leadership and growth zones','Environmental optimisation']},
+ {k:'People',sys:'BaZi',han:'人',id:'bazi-analysis',d:'Understanding the strengths and dynamics of the people involved.',li:['Individual destiny analysis','Leadership profiling','Hiring and team compatibility','Business partner alignment']},
+ {k:'Timing',sys:'Strategic Execution',han:'天',id:'yearly-forecast',d:'Choosing when to act, invest and move.',li:['Business and investment timing','Property acquisition and exit timing','Important milestones','Opportunity windows and risk management']}
+];
+const pill=(p,full)=>`<article class="pillar"><i lang="zh">${p.han}</i><small>${p.sys}</small><h3>${p.k}</h3><p>${p.d}</p>${full?`<ul>${p.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<a class="more" href="#${full?'contact':'approach'}">${full?'Book a consultation':'Learn more'}</a></article>`;
+$('#homePillars').innerHTML=PILLARS.map(p=>pill(p,false)).join('');
+$('#approachPillars').innerHTML=PILLARS.map(p=>pill(p,true)).join('');
+const HUB=[['corporate-feng-shui','i-tower','Corporate Feng Shui','Office layout, zoning, leadership positioning and Flying Stars.'],['residential-feng-shui','i-compass','Residential Feng Shui','Floor plans, space planning, renovation and element balancing.'],['bazi-analysis','i-pillars','BaZi Destiny Analysis','Life blueprint, leadership profiling and team compatibility.'],['yearly-forecast','i-compass','Yearly Forecast & Planning','A personalised roadmap with monthly guidance.'],['education','i-lotus','Education & Training','BaZi and Feng Shui courses and corporate workshops.'],['readings','i-pillars','2027 Reading Sessions','Eight sessions, from BaZi and Tarot to annual forecasts.']];
+const hub=HUB.map(h=>`<a class="hubcard" href="#${h[0]}"><span class="hi"><svg viewBox="0 0 120 120"><use href="#${h[1]}"/></svg></span><b>${h[2]}</b><span>${h[3]}</span><em>Explore →</em></a>`).join('');
+$('#homeHub').innerHTML=hub;$('#svcHub').innerHTML=hub;
+
+ICON.mail='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>';
+$$('[data-i]').forEach(e=>e.innerHTML=ICON[e.dataset.i]);
+
+const PERSP=[['性','Personal characteristics','Your natural temperament, as described by your birth chart.'],['長','Strengths and development','What comes naturally to you, and where you can grow.'],['緣','Relationships','How you relate to partners, family and colleagues.'],['業','Career and direction','The kind of work and environments that suit you.'],['機','Business opportunities','Perspectives on timing and on the decisions ahead.'],['宅','Living and working spaces','How your home and workplace support you.']];
+$('#persp').innerHTML=PERSP.map(p=>`<div class="persp"><i lang="zh">${p[0]}</i><div><b>${p[1]}</b><span>${p[2]}</span></div></div>`).join('');
+
+const EL=[['木','Wood','Growth and vision'],['火','Fire','Passion and visibility'],['土','Earth','Stability and trust'],['金','Metal','Clarity and structure'],['水','Water','Wisdom and flow']];
+$('#elements').innerHTML=EL.map(e=>`<div class="el"><i lang="zh">${e[0]}</i><b>${e[1]}</b><span>${e[2]}</span></div>`).join('');
+
+const SVC=[
+ {id:'bazi',icon:'i-pillars',t:'BaZi & Chinese Astrology',type:'BaZi & Chinese Astrology',btn:'Enquire about BaZi consultation',
+  s:'Understand your natural characteristics, strengths and timing through the Four Pillars of your birth.',
+  d:['BaZi, meaning “eight characters”, is a traditional Chinese system based on your birth information: the year, month, day and hour you were born. These form four pillars that describe the balance of the Five Elements in your chart.','Venus reads your chart to offer perspectives on who you are and on the phases of your life. A consultation provides guidance for reflection, not guaranteed predictions.'],
+  lists:[['A consultation may explore',['Personal characteristics','Natural strengths','Potential challenges','Career and professional direction','Relationship dynamics','Life and timing perspectives']],['Who is this for?',['Anyone seeking clearer self-understanding','People facing a career or life decision','Couples and families','Professionals and business owners']],['What can clients expect?',['A private, confidential session','Your chart explained in plain language','Time for your own questions','Practical points to reflect on']]]},
+ {id:'feng-shui',icon:'i-compass',t:'Feng Shui Consultation',type:'Feng Shui',btn:'Enquire about Feng Shui',
+  s:'Consider the relationship between you and the spaces where you live and work.',
+  d:['Feng Shui is the traditional practice of considering the relationship between people and their surrounding environments: how a space is oriented, arranged and used.','With her background in Singapore real estate, Venus brings a practical eye to homes, commercial spaces and property decisions.'],
+  lists:[['Topics may include',['Residential environments','Commercial spaces','Space arrangement','Environmental harmony','Property-related consultations']],['Who is this for?',['Homeowners and tenants','Families planning a move or renovation','Business owners and their premises','Property buyers and investors']],['What can clients expect?',['A discussion of your space and goals','Observations on layout and arrangement','Practical, considered suggestions','The exact scope confirmed when you enquire']]]},
+ {id:'corporate',img:'intro-hero.webp',t:'Corporate & Personal Consultations',type:'Corporate Consultation',btn:'Corporate enquiries',
+  s:'Perspectives for business owners, executives, property professionals and organisations.',
+  d:['Venus offers readings to corporate clients as well as individuals. In a professional context, Chinese Metaphysics can support strategic reflection: on people, on timing and on the working environment.','These consultations are perspectives to consider alongside your own professional judgement. They do not promise financial returns or business success.'],
+  lists:[['Designed for',['Business owners','Company executives','Entrepreneurs','Corporate organisations','Property professionals']],['Possible applications',['Understanding working relationships','Considering business timing','Exploring environmental harmony','Supporting strategic reflection']],['How to arrange',['Send a corporate enquiry','Discuss your objectives with Venus’s team','Agree the format and confidentiality']]]},
+ {id:'seminars',img:'intro-stage.webp',t:'Seminars & Private Talks',type:'Seminar & Speaking Engagement',btn:'Enquire about an event',
+  s:'Engaging talks on Chinese Metaphysics, the year ahead and favourable energies.',
+  d:['Venus has given seminars and talks since 2006. She has presented Chinese New Year talks in Manila and Cebu, including events with Shangri-La Plaza and Shang Properties.','Talks are tailored to the audience, from private groups to corporate events. Available formats are confirmed when you enquire.'],
+  lists:[['Formats',['Private group sessions','Corporate events','Educational talks','Chinese New Year presentations']],['Suitable for',['Companies and teams','Clubs and private groups','Property developers and their clients','Event organisers']],['How to arrange',['Tell us the date, place and audience','Discuss the topic and format','Receive confirmation from Venus’s team']]]}
+];
+const art=s=>s.img?`<div class="art reveal"><img loading="lazy" decoding="async" class="pimg" src="${s.img}" alt="Venus Wang-Lysiak" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%"></div>`:`<div class="art reveal"><svg viewBox="0 0 120 120"><use href="#${s.icon}"/></svg></div>`;
+if($('#homeCards'))$('#homeCards').innerHTML=SVC.slice(0,3).map(s=>`<article class="card reveal"><div class="art">${s.img?`<img loading="lazy" decoding="async" src="${s.img}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%">`:`<svg viewBox="0 0 120 120"><use href="#${s.icon}"/></svg>`}</div><div class="body"><h3>${s.t}</h3><p>${s.s}</p><a class="more" href="#${s.id}">Learn more</a></div></article>`).join('');
+$('#svcNav').innerHTML=SVC.map(s=>`<a href="#${s.id}">${s.t}</a>`).join('');
+$('#fSvc').innerHTML=SVC.map(s=>`<li><a href="#${s.id}">${s.t}</a></li>`).join('');
+$('#svcList').innerHTML=SVC.map((s,i)=>`<article class="svc" id="${s.id}"><div class="wrap">
+ <div class="split${i%2?' flip':''}">${i%2?'':art(s)}<div class="reveal"><div class="kicker">Service ${i+1}</div><h2>${s.t}</h2><p class="lead">${s.d[0]}</p><p>${s.d[1]}</p><a class="btn btn-gold" href="#contact" data-type="${s.type}">${s.btn}</a></div>${i%2?art(s):''}</div>
+ <div class="lists three">${s.lists.map((l,k)=>`<div><h4>${l[0]}</h4>${k===2&&/arrange/i.test(l[0])?`<ol class="howto">${l[1].map(x=>`<li>${x}</li>`).join('')}</ol>`:`<ul>${l[1].map(x=>`<li>${x}</li>`).join('')}</ul>`}</div>`).join('')}</div>
+</div></article>`).join('');
+
+const PRESS=[
+ {pub:'LUXUO',kind:'Interview',date:'24 September 2021',title:'Venus Wang: On a Mission To Find Homes, Not Houses',d:'An in-depth interview on her path into real estate, her mentor Master Pang, her “3 Hs” philosophy and how she sees Chinese Metaphysics as nature versus nurture.',url:'https://www.luxuo.com/properties/luxury-locations/venus-wang-on-a-mission-to-find-homes-and-not-houses.html',img:'intro-hero.webp'},
+ {pub:'Tatler',kind:'Feature',date:'12 March 2024',title:'Meet the feng shui and ba zi masters modernising the craft',d:'Tatler profiles Venus among the practitioners modernising the craft, alongside her work as a senior branch director at PropNex.',url:'https://www.tatlerasia.com/lifestyle/entertainment/feng-shui-and-ba-zi-masters-modernising-the-craft'},
+ {pub:'Philstar',kind:'Coverage',date:'30 January 2025',title:'“Expect a lot of changes in technology, culture and society,” says feng shui expert',d:'Coverage of Venus’s Lunar New Year talk “Unlocking Wisdom, Wealth and Wellness” at the Grand Atrium of Shangri-La Plaza, Manila.',url:'https://www.philstar.com/lifestyle/2025/01/30/2417759/expect-lot-changes-technology-culture-and-society-says-feng-shui-expert'},
+ {pub:'The Freeman',kind:'Philstar · Event',date:'27 February 2026',title:'Shang Properties ushers in Chinese New Year with metaphysics master Venus Wang',d:'Shang Properties invited Venus to give BaZi talks on the Year of the Horse in Manila and Cebu.',url:'https://www.philstar.com/the-freeman/cebu-lifestyle/2026/02/27/2510372/shang-properties-ushers-chinese-new-year-with-metaphysics-master-venus-wang'}
+];
+const pcard=(p,feat)=>feat&&p.img?`<article class="pcard feature"><div class="pimgw"><img loading="lazy" decoding="async" src="${p.img}" alt="Venus Wang-Lysiak"></div><div class="ptext"><div class="pub">${p.pub}<em>${p.kind}</em></div><div class="meta">${p.date}</div><h3>${p.title}</h3><p>${p.d}</p><a class="more" href="${p.url}" target="_blank" rel="noopener">Read article</a></div></article>`
+ :`<article class="pcard"><div class="pub">${p.pub}<em>${p.kind}</em></div><div class="meta">${p.date}</div><h3>${p.title}</h3><p>${p.d}</p><a class="more" href="${p.url}" target="_blank" rel="noopener">Read article</a></article>`;
+$('#homePress').innerHTML=PRESS.map(p=>pcard(p,false)).join('');
+$('#aboutPress').innerHTML=PRESS.map(p=>pcard(p,false)).join('');
+$('#mediaPress').innerHTML=PRESS.map((p,i)=>pcard(p,i===0)).join('');
+const TALKS=[
+ {pub:'Shangri-La Plaza',kind:'Manila',date:'January 2025',title:'Unlocking Wisdom, Wealth and Wellness',d:'A Lunar New Year Feng Shui talk at the Grand Atrium, Shangri-La Plaza, on the Year of the Wood Snake.',url:PRESS[2].url},
+ {pub:'Shang Properties',kind:'Manila & Cebu',date:'February 2026',title:'Chinese New Year BaZi talks',d:'Talks at Shangri-La The Fort, Manila, and the Shang Bauhinia Residences show suite in Cebu Business Park, for homeowners, investors and clients.',url:PRESS[3].url}
+];
+$('#talks').innerHTML=$('#pastEvents').innerHTML=TALKS.map(p=>pcard(p,false)).join('');
+
+const VID=[
+ {yt:'gaDq1x_H3F0',img:'thumbs/rabbit.webp',src:'PropertyAccess',t:'2023 Year of the Rabbit Feng Shui & Chinese Zodiac Predictions'},
+ {yt:'DtKEJlfEmsk',img:'thumbs/lucky2022.webp',src:'Video',t:'Feng Shui & Chinese Zodiac Predictions, Part 1: Lucky Feng Shui for 2022'}
+];
+$('#mgrid').innerHTML=VID.map(m=>`<a class="mcard" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${m.yt}"><div class="thumb has-img"><img src="https://i.ytimg.com/vi/${m.yt}/hqdefault.jpg" data-fb="${m.img}" alt="" loading="lazy"><span class="play"></span></div><div class="body"><span class="tag">${m.src}</span><h3 style="margin-top:12px">${m.t}</h3><span class="go">Watch video →</span></div></a>`).join('');
+$$('#mgrid img[data-fb]').forEach(i=>{const fb=()=>{if(!i.src.endsWith(i.dataset.fb))i.src=i.dataset.fb};i.addEventListener('error',fb);if(i.complete&&!i.naturalWidth)fb()});
+
+const TL=[
+ ['Age 8','A first classroom','Her mother took a real estate course and Venus tagged along. Around the same time she met Master Pang, the Chinese Metaphysics master who has guided her ever since.'],
+ ['Childhood','Reading people','An early fascination with people and their characteristics drew her to the study of Chinese Metaphysics.'],
+ ['Age 16','Choosing real estate','She dreamed of fashion design, but Master Pang saw real estate in her chart. At 16 she decided to pursue it, and continued her metaphysics studies alongside.'],
+ ['Studies','Building and Real Estate Management','She studied Building and Real Estate Management, paying her own fees by giving private tuition to neighbourhood children.'],
+ ['2001','First steps in property','After a short stint as a part-time telemarketer at a property firm, she designed her own district flyers, met clients and closed her first sale.'],
+ ['Age 21','Top Rookie','Named Top Rookie of the year by the Institute of Estate Agents. The Straits Times interviewed her, and Cleo magazine called her a “Millionaire below 25”.'],
+ ['2006','Seminars and talks','Began giving seminars and talks on her success and on harnessing favourable energies.'],
+ ['2012','Giving back','Charity drives, also guided by Master Pang, became part of her work.'],
+ ['2024','Modernising the craft','Profiled by Tatler as a senior branch director at PropNex who also gives BaZi consultations, talks and lectures.'],
+ ['2025 to 2026','Manila and Cebu','Lunar New Year talks at Shangri-La Plaza, and BaZi talks with Shang Properties in Manila and Cebu.']
+];
+$('#timeline').innerHTML=TL.map(t=>`<li><b>${t[0]}</b><div><h4>${t[1]}</h4><p>${t[2]}</p></div></li>`).join('');
+
+const ART=[
+ {id:'article-bazi-explained',cat:'BaZi Explained',date:'13 December 2026',icon:'i-pillars',title:'BaZi explained: reading the Four Pillars of Destiny',sum:'What a BaZi chart is, how it is built from your birth information, and what it can and cannot tell you.',
+  body:`<p>BaZi (八字) means “eight characters”. It is a traditional Chinese system that turns the year, month, day and hour of your birth into four pillars. Each pillar has two characters: a Heavenly Stem above and an Earthly Branch below. Eight characters in all.</p>
+<h2>The Five Elements</h2><p>Every character belongs to one of the Five Elements: Wood, Fire, Earth, Metal and Water. A practitioner looks at how these elements are balanced in your chart, which are strong, which are weak and how they interact. The element of your day pillar's Heavenly Stem is often called the Day Master and represents you.</p>
+<h2>What a reading looks at</h2><ul><li>Your natural characteristics and temperament</li><li>Strengths you can build on and areas that may need attention</li><li>How you tend to relate to others</li><li>The kinds of work and environments that may suit you</li><li>Luck pillars: ten-year phases that bring different energies into focus</li></ul>
+<h2>Nature and nurture</h2><p>Venus often describes BaZi as a question of nature versus nurture. The chart describes your nature. What you do with that understanding is nurture, and it remains your choice. A reading is a perspective for reflection, not a fixed fate.</p>
+<h2>What you need for a reading</h2><p>Your date of birth, the time as accurately as you know it, and the place of birth.</p>`},
+ {id:'article-period-9',cat:'Annual Energy & Cycles',date:'13 December 2026',icon:'i-compass',title:'Period 9: the Feng Shui cycle of Fire',sum:'Feng Shui divides time into twenty-year periods. Here is what Period 9 is and why it matters for homes and work.',
+  body:`<p>In the Flying Stars school of Feng Shui, time is divided into nine periods of twenty years each. Every period is associated with a different energy, and the current one shapes how practitioners read homes and buildings.</p>
+<h2>A period ruled by Fire</h2><p>We are now in Period 9, which runs until 2043 and is associated with the element Fire. Speaking in Manila in January 2025, Venus described it as the beginning of an “Age of Fire”, a time she linked to change in technology, culture and society.</p>
+<h2>What it means in practice</h2><ul><li>Feng Shui assessments of homes and offices are read against the current period.</li><li>Fire is associated with visibility, communication and transformation.</li><li>Adaptability matters: Venus encouraged audiences to check that their skills remain relevant and to stay calm when challenged.</li></ul>
+<h2>Keep it in perspective</h2><p>A period is a broad backdrop. How it applies to you depends on your own chart and your own spaces, which is what a personal consultation explores.</p>`},
+ {id:'article-shang-2026',cat:'Events & Announcements',date:'27 February 2026',img:'intro-hero.webp',title:'Chinese New Year 2026: BaZi talks with Shang Properties in Manila and Cebu',sum:'A record of Venus’s Year of the Horse talks for Shang Properties in Manila and Cebu.',
+  body:`<p>To welcome the Chinese New Year, Shang Properties invited Venus to give BaZi talks in two cities: at Shangri-La The Fort in Manila, and at the Shang Bauhinia Residences show suite in Cebu Business Park.</p>
+<h2>The Year of the Horse</h2><p>Speaking to homeowners, investors and Shang Properties clients, Venus shared her perspective on the year’s energy and how it may affect business, investments and long-term planning. “The Year of the Horse encourages movement, strategic action, and decisive investments,” she said. In Cebu she focused on timing, movement and calculated risk-taking.</p>
+<p>Read the original coverage in <a href="https://www.philstar.com/the-freeman/cebu-lifestyle/2026/02/27/2510372/shang-properties-ushers-chinese-new-year-with-metaphysics-master-venus-wang" target="_blank" rel="noopener">The Freeman</a>.</p>`,
+  note:'This article records remarks made for 2026. It is not a forecast for later years.'}
+];
+const acard=a=>`<article class="acard" data-cat="${a.cat}"><div class="acover">${a.img?`<img loading="lazy" decoding="async" src="${a.img}" alt="" style="object-position:center 20%">`:`<svg viewBox="0 0 120 120"><use href="#${a.icon}"/></svg>`}</div><div class="body"><span class="tag" style="align-self:flex-start">${a.cat}</span><div class="ameta" style="margin-top:12px">${a.date} · Venusology</div><h3>${a.title}</h3><p>${a.sum}</p><a class="more" href="#${a.id}">Read article</a></div></article>`;
+const CATS=['All','BaZi Explained','Feng Shui Insights','Chinese Zodiac','Annual Energy & Cycles','Business & Metaphysics','Events & Announcements'];
+$('#filters').innerHTML=CATS.map((c,i)=>`<button type="button" aria-pressed="${!i}" data-c="${c}">${c}</button>`).join('');
+const drawA=c=>{const l=ART.filter(a=>c==='All'||a.cat===c);$('#agrid').innerHTML=l.length?l.map(acard).join(''):'<p class="lead">No articles in this category yet. New articles will appear here.</p>'};
+drawA('All');
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawA(b.dataset.c)});
+const showArticle=a=>{
+ $('#aCat').textContent=a.cat;$('#aTitle').textContent=a.title;
+ $('#aBy').innerHTML=`<span>${a.date}</span><span>By Venusology</span>`;
+ $('#aBody').innerHTML=`<div class="acover">${a.img?`<img loading="lazy" decoding="async" src="${a.img}" alt="" style="object-position:center 20%">`:`<svg viewBox="0 0 120 120"><use href="#${a.icon}"/></svg>`}</div>${a.body}${a.note?`<p class="note">${a.note}</p>`:''}<p class="note">Published ${a.date} by Venusology.</p>`;
+ $('#aRel').innerHTML=ART.filter(x=>x!==a).map(acard).join('');
+ document.title=a.title+' | Venusology';
+};
+
+$('#clist').innerHTML=[['wa','WhatsApp','+65 9328 1333','https://wa.me/6593281333'],['wa','WhatsApp','+65 9368 1333','https://wa.me/6593681333'],['ig','Instagram, follow or DM','@venusology3','https://www.instagram.com/venusology3/'],['tel','Phone call','+65 9368 1333','tel:+6593681333'],['mail','Email','Venuswang@ymail.com','mailto:Venuswang@ymail.com'],['mail','Email','alexandrelysiak85@gmail.com','mailto:alexandrelysiak85@gmail.com']].map(c=>`<a class="crow" href="${c[3]}" target="_blank" rel="noopener"><span class="ci">${ICON[c[0]]}</span><span><small>${c[1]}</small><b>${c[2]}</b></span></a>`).join('');
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+const watch=()=>$$('section.on .reveal:not(.in)').forEach(el=>io.observe(el));
+
+// menu
+const mb=$('#menuBtn');
+const setMenu=o=>{document.body.classList.toggle('menu-open',o);mb.setAttribute('aria-expanded',o);if(o)$('#closeBtn').focus()};
+$$('#drawer .tog').forEach(t=>t.addEventListener('click',()=>{const o=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',o);document.getElementById(t.getAttribute('aria-controls')).hidden=!o}));
+mb.addEventListener('click',()=>{const h=location.hash.slice(1);$$('#drawer .grp').forEach(g=>{const on=!!g.querySelector(`.subm a[href="#${h}"]`);g.querySelector('.tog').setAttribute('aria-expanded',on);g.querySelector('.subm').hidden=!on});setMenu(true)});
+$('#closeBtn').addEventListener('click',()=>{setMenu(false);mb.focus()});
+$('#scrim').addEventListener('click',()=>setMenu(false));
+$$('#drawer a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+addEventListener('scroll',()=>$('#top').classList.toggle('scrolled',scrollY>10),{passive:true});
+
+// routing
+const views=$$('main>section[data-view]').map(s=>s.dataset.view);
+const mdesc=document.querySelector('meta[name=description]');
+let pickType=null;
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-type]');if(a)pickType=a.dataset.type});
+const route=()=>{
+ let h=decodeURIComponent(location.hash.slice(1))||'home',target=null,artc=null;
+ if(h==='main')h='home';
+ artc=ART.find(a=>a.id===h);
+ if(artc)h='article';
+ else if(!views.includes(h)||h==='article'){const el=document.getElementById(h);if(el&&el.closest('[data-view]')){target=el;h=el.closest('[data-view]').dataset.view}else h='home'}
+ $$('main>section[data-view]').forEach(s=>s.classList.toggle('on',s.dataset.view===h));
+ const sec=$(`[data-view="${h}"]`);
+ document.title=sec.dataset.title;mdesc.setAttribute('content',sec.dataset.desc);
+ if(artc)showArticle(artc);
+ const SUB={'corporate-feng-shui':'services','residential-feng-shui':'services','bazi-analysis':'services','yearly-forecast':'services'};const navKey=h==='article'?'insights':(SUB[h]&&!$(`#toplinks a[href="#${h}"]`)?SUB[h]:h);
+ $$('#toplinks a,#links a').forEach(a=>a.getAttribute('href')==='#'+navKey?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ setMenu(false);
+ if(target)requestAnimationFrame(()=>target.scrollIntoView({behavior:'smooth'}));else window.scrollTo({top:0,behavior:'instant'});
+ if(h==='contact'&&pickType){const o=[...$('#ft').options].find(o=>o.text===pickType);if(o)$('#ft').value=o.value;pickType=null}
+ watch();
+};
+addEventListener('hashchange',route);
+route();
+
+// form
+$('#enq').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.target,err=$('#err');
+ const name=f.name.value.trim(),email=f.email.value.trim(),phone=f.phone.value.trim();
+ if(!name||!/^\S+@\S+\.\S+$/.test(email)||!phone){err.textContent='Please add your name, a valid email address and your telephone number.';return}
+ if(!$('#fc').checked){err.textContent='Please tick the consent box so we can reply to you.';return}
+ err.textContent='';
+ const method=(f.querySelector('input[name=method]:checked')||{}).value||'';
+ const msg=`Hello Venus, I would like to make an enquiry.\nName: ${name}\nEmail: ${email}\nTelephone: ${phone}\nConsultation type: ${f.type.value}\nPreferred contact: ${method}\nMessage: ${f.msg.value.trim()||'-'}`;
+ $('#waLink').href='https://wa.me/6593681333?text='+encodeURIComponent(msg);
+ $('#ok').classList.add('show');$('#ok').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+$('#yr').textContent=new Date().getFullYear();
+}
+</script>
+<a class="mcta" id="mcta" href="#contact">Book a consultation</a>
+<script>(function(){var m=document.getElementById("mcta");function u(){m.classList.toggle("off",location.hash.indexOf("#contact")===0)}addEventListener("hashchange",u);u()})();</script>
+</body>
+</html>
